@@ -1,0 +1,837 @@
+<title>The First AE Call — The Hanover Insurance Group</title>
+<style>
+  :root {
+    --paper:      #EDEDE7;
+    --card:       #F6F6F2;
+    --ink:        #16191C;
+    --ink-soft:   #565C62;
+    --ink-faint:  #7C8288;
+    --rule:       #D4D5CD;
+    --rule-soft:  #E2E3DC;
+    --accent:     #97362B;
+    --navy:       #22405E;
+    --stamp-bg:   rgba(151, 54, 43, 0.055);
+
+    --serif: Georgia, "Iowan Old Style", "Source Serif Pro", "Times New Roman", serif;
+    --sans:  ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --mono:  ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+    --measure: 66ch;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper:     #14161A;
+      --card:      #1A1D22;
+      --ink:       #E4E5E1;
+      --ink-soft:  #9BA1A7;
+      --ink-faint: #7B8188;
+      --rule:      #2B2F35;
+      --rule-soft: #23272C;
+      --accent:    #D47766;
+      --navy:      #8FB2D4;
+      --stamp-bg:  rgba(212, 119, 102, 0.07);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --paper:     #14161A;
+    --card:      #1A1D22;
+    --ink:       #E4E5E1;
+    --ink-soft:  #9BA1A7;
+    --ink-faint: #7B8188;
+    --rule:      #2B2F35;
+    --rule-soft: #23272C;
+    --accent:    #D47766;
+    --navy:      #8FB2D4;
+    --stamp-bg:  rgba(212, 119, 102, 0.07);
+  }
+
+  :root[data-theme="light"] {
+    --paper:     #EDEDE7;
+    --card:      #F6F6F2;
+    --ink:       #16191C;
+    --ink-soft:  #565C62;
+    --ink-faint: #7C8288;
+    --rule:      #D4D5CD;
+    --rule-soft: #E2E3DC;
+    --accent:    #97362B;
+    --navy:      #22405E;
+    --stamp-bg:  rgba(151, 54, 43, 0.055);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.0625rem;
+    line-height: 1.68;
+    -webkit-font-smoothing: antialiased;
+    margin: 0;
+    padding: 0;
+  }
+
+  .sheet {
+    max-width: var(--measure);
+    margin: 0 auto;
+    padding: clamp(2.5rem, 6vw, 5rem) clamp(1.25rem, 5vw, 2rem) 6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.25rem;
+  }
+
+  /* ---------- masthead ---------- */
+
+  .masthead { display: flex; flex-direction: column; gap: 1rem; }
+
+  .eyebrow {
+    font-family: var(--sans);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  h1 {
+    font-family: var(--sans);
+    font-size: clamp(1.9rem, 5.2vw, 2.55rem);
+    font-weight: 680;
+    letter-spacing: -0.022em;
+    line-height: 1.12;
+    text-wrap: balance;
+    margin: 0;
+  }
+
+  .standfirst {
+    color: var(--ink-soft);
+    font-size: 1.02rem;
+    margin: 0;
+    max-width: 52ch;
+  }
+
+  .timebox {
+    font-family: var(--mono);
+    font-size: 0.775rem;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    border-left: 2px solid var(--rule);
+    padding: 0.1rem 0 0.1rem 0.85rem;
+  }
+
+  /* ---------- section rhythm ---------- */
+
+  section { display: flex; flex-direction: column; gap: 1.05rem; }
+
+  h2 {
+    font-family: var(--sans);
+    font-size: 1.42rem;
+    font-weight: 660;
+    letter-spacing: -0.014em;
+    line-height: 1.22;
+    text-wrap: balance;
+    margin: 0.6rem 0 0;
+    padding-top: 1.6rem;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    align-items: baseline;
+    gap: 0.7rem;
+  }
+
+  h2 .partno {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    text-transform: uppercase;
+    flex: none;
+  }
+
+  h3 {
+    font-family: var(--sans);
+    font-size: 1.075rem;
+    font-weight: 640;
+    letter-spacing: -0.006em;
+    line-height: 1.34;
+    text-wrap: balance;
+    margin: 1.15rem 0 0;
+  }
+
+  h4 {
+    font-family: var(--sans);
+    font-size: 0.95rem;
+    font-weight: 640;
+    line-height: 1.4;
+    text-wrap: balance;
+    margin: 0.9rem 0 0;
+  }
+
+  p { margin: 0; }
+
+  strong { font-weight: 700; }
+  em { font-style: italic; }
+
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:focus-visible, li:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.855em;
+    background: var(--rule-soft);
+    padding: 0.1em 0.34em;
+    border-radius: 3px;
+    word-break: break-word;
+  }
+
+  /* ---------- summary stamp ---------- */
+
+  .stamp {
+    background: var(--stamp-bg);
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--accent);
+    padding: 1.4rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .stamp .eyebrow { color: var(--accent); }
+
+  .stamp ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: pt;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    font-size: 0.985rem;
+  }
+
+  .stamp ol li {
+    counter-increment: pt;
+    display: grid;
+    grid-template-columns: 1.65rem 1fr;
+    align-items: start;
+  }
+
+  .stamp ol li::before {
+    content: counter(pt, decimal-leading-zero);
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    color: var(--accent);
+    padding-top: 0.34em;
+  }
+
+  /* ---------- contents ---------- */
+
+  .contents {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    font-family: var(--sans);
+    font-size: 0.845rem;
+  }
+
+  .contents ul {
+    margin: 0; padding: 0; list-style: none;
+    display: flex; flex-wrap: wrap; gap: 0.4rem 1.15rem;
+  }
+
+  .contents a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .contents a:hover { color: var(--accent); border-color: var(--accent); }
+
+  /* ---------- prose lists ---------- */
+
+  ul.prose, ol.prose {
+    margin: 0;
+    padding-left: 1.15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  ul.prose { list-style: none; padding-left: 0; }
+  ul.prose > li {
+    padding-left: 1.15rem;
+    position: relative;
+  }
+  ul.prose > li::before {
+    content: "";
+    position: absolute;
+    left: 0.15rem;
+    top: 0.72em;
+    width: 0.34rem;
+    height: 1px;
+    background: var(--accent);
+  }
+
+  ol.prose > li { padding-left: 0.25rem; }
+  ol.prose > li::marker { font-family: var(--mono); font-size: 0.8em; color: var(--ink-faint); }
+
+  /* ---------- pull quotes ---------- */
+
+  blockquote {
+    margin: 0.35rem 0;
+    padding: 0 0 0 1.15rem;
+    border-left: 2px solid var(--rule);
+    color: var(--ink-soft);
+    font-style: italic;
+  }
+
+  .thesis {
+    border: 1px solid var(--rule);
+    border-top: 3px solid var(--navy);
+    background: var(--card);
+    padding: 1.4rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    font-style: normal;
+    color: var(--ink);
+    margin: 0.35rem 0;
+  }
+
+  .thesis .lede {
+    font-family: var(--sans);
+    font-size: 1.14rem;
+    font-weight: 660;
+    letter-spacing: -0.012em;
+    line-height: 1.34;
+    text-wrap: balance;
+  }
+
+  .thesis p:last-child { color: var(--ink-soft); font-size: 0.99rem; }
+
+  /* ---------- table ---------- */
+
+  .tablewrap { overflow-x: auto; margin: 0.35rem 0; }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 30rem;
+    font-family: var(--sans);
+    font-size: 0.855rem;
+    line-height: 1.45;
+  }
+
+  thead th {
+    text-align: left;
+    font-weight: 620;
+    font-size: 0.685rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    border-bottom: 1px solid var(--ink-faint);
+    padding: 0 0.85rem 0.5rem 0;
+    white-space: nowrap;
+  }
+
+  tbody td {
+    border-bottom: 1px solid var(--rule-soft);
+    padding: 0.62rem 0.85rem 0.62rem 0;
+    vertical-align: top;
+  }
+
+  tbody tr:last-child td { border-bottom: none; }
+  tbody td:first-child { font-weight: 620; white-space: nowrap; }
+  tbody td:last-child { padding-right: 0; }
+
+  .threat {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .t-high { color: var(--accent); font-weight: 600; }
+  .t-mid  { color: var(--ink-soft); }
+  .t-low  { color: var(--ink-faint); }
+
+  /* ---------- message blocks ---------- */
+
+  .msg {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: 1.15rem 0 0;
+    border-top: 1px solid var(--rule-soft);
+  }
+
+  .msg-line {
+    font-family: var(--sans);
+    font-size: 1.03rem;
+    font-weight: 640;
+    line-height: 1.36;
+    text-wrap: balance;
+  }
+
+  .say {
+    font-style: italic;
+    color: var(--navy);
+    padding-left: 0.9rem;
+    border-left: 2px solid var(--navy);
+  }
+
+  .tag {
+    font-family: var(--sans);
+    font-size: 0.68rem;
+    font-weight: 660;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-right: 0.5rem;
+  }
+
+  /* ---------- worksheet ---------- */
+
+  .worksheet {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    padding: 1.4rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+  }
+
+  .worksheet h4 { margin-top: 0; }
+
+  .side-label {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 0.6rem;
+  }
+
+  ol.fill {
+    margin: 0;
+    padding-left: 1.3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    font-size: 0.965rem;
+  }
+
+  ol.fill > li::marker { font-family: var(--mono); font-size: 0.78em; color: var(--accent); }
+
+  .blank {
+    display: inline-block;
+    min-width: 3.4rem;
+    border-bottom: 1px solid var(--ink-faint);
+    margin-left: 0.2rem;
+    vertical-align: baseline;
+  }
+
+  .source-note {
+    font-size: 0.855rem;
+    color: var(--ink-soft);
+    font-style: italic;
+    border-top: 1px solid var(--rule-soft);
+    padding-top: 0.85rem;
+  }
+
+  /* ---------- kill list ---------- */
+
+  .killlist {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .killlist li {
+    font-family: var(--mono);
+    font-size: 0.755rem;
+    line-height: 1.35;
+    color: var(--ink-soft);
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    padding: 0.2rem 0.45rem;
+    text-decoration: line-through;
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 1px;
+  }
+
+  /* ---------- objections ---------- */
+
+  .objection {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.95rem 0 0;
+    border-top: 1px solid var(--rule-soft);
+    font-size: 0.985rem;
+  }
+
+  .q { font-style: italic; color: var(--ink-soft); }
+
+  .a {
+    padding-left: 0.9rem;
+    border-left: 2px solid var(--accent);
+  }
+
+  .aside { font-size: 0.9rem; color: var(--ink-soft); }
+
+  /* ---------- exit ---------- */
+
+  .exit {
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--navy);
+    padding: 1rem 1.2rem;
+    font-size: 0.985rem;
+  }
+
+  /* ---------- numbered wrap-up ---------- */
+
+  ol.steps {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: st;
+    display: flex;
+    flex-direction: column;
+    gap: 1.05rem;
+  }
+
+  ol.steps > li {
+    counter-increment: st;
+    display: grid;
+    grid-template-columns: 2.1rem 1fr;
+    align-items: start;
+  }
+
+  ol.steps > li::before {
+    content: counter(st);
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--accent);
+    padding-top: 0.4em;
+  }
+
+  footer {
+    border-top: 1px solid var(--rule);
+    padding-top: 1.5rem;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    color: var(--ink-faint);
+    line-height: 1.6;
+  }
+
+  @media (max-width: 34rem) {
+    body { font-size: 1.02rem; }
+    .stamp, .worksheet, .thesis { padding-left: 1.05rem; padding-right: 1.05rem; }
+    h2 { flex-direction: column; gap: 0.3rem; }
+  }
+</style>
+
+<article class="sheet">
+
+  <header class="masthead">
+    <div class="eyebrow">Product marketing take-home · for Jack Mackey</div>
+    <h1>The First AE Call — The Hanover Insurance Group</h1>
+    <p class="standfirst">What the AE should say on a first call into a carrier that has already built the thing we sell, and what he should bring with him.</p>
+    <p class="timebox">Time spent: about 2h50m against the 3h cap.<br>Where I ran out of road, I've said so rather than padded.</p>
+  </header>
+
+  <div class="stamp">
+    <div class="eyebrow">The short version</div>
+    <ol>
+      <li>Hanover has already built document ingestion and triage, and their COO said so on the Q1 earnings call. The competitor on this call is their own roadmap.</li>
+      <li>So the pitch can't be "we read your documents." It has to be about the thing summarization doesn't fix: which document has a clock running on it.</li>
+      <li>That argument belongs in the loss line, not the expense line. Their expense ratio is bad for reasons claims mail can't fix. Their liability reserves are the pressure point.</li>
+      <li>The asset I'd build is a worksheet, not a one-pager, because a worksheet audits their process instead of describing our capability. You can't rebut an audit of your own workflow with a slide about your roadmap.</li>
+      <li>Notch's biggest gap at this account is evidence. I've flagged where I'd close it and what happens if we don't.</li>
+    </ol>
+  </div>
+
+  <nav class="contents" aria-label="Contents">
+    <div class="eyebrow">Contents</div>
+    <ul>
+      <li><a href="#premise">Two things I checked</a></li>
+      <li><a href="#part1">1 · Landscape</a></li>
+      <li><a href="#part2">2 · The message</a></li>
+      <li><a href="#part3">3 · The asset</a></li>
+      <li><a href="#wrap">Wrap-up</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============ PREMISE ============ -->
+  <section id="premise">
+    <h2><span class="partno">First</span> Two things I checked</h2>
+    <p>Both of these change the work, so I want them stated up front rather than buried.</p>
+
+    <h3>There is no VP of Claims Operations at Hanover</h3>
+    <p>The brief names one. The org chart doesn't have one. Two people own this workload:</p>
+    <ul class="prose">
+      <li><strong>Carmen Sharp, SVP Claims.</strong> Her remit covers "new claim intake, claims administrative support, compliance and QA for all lines."</li>
+      <li><strong>Kiran Mallavarapu, SVP Claims.</strong> Strategy, analytics, vendor management, SIU. Formerly EVP Legal at Liberty Mutual. He also sits on the advisory boards of LegalMation and Neota, both legal-document-automation companies.</li>
+    </ul>
+    <p>I've written to the role as briefed. But the AE should establish in his first five minutes which of these two his contact reports into. If it's Mallavarapu, he is talking to someone who evaluates document AI recreationally, and every soft claim will get priced accordingly.</p>
+
+    <h3>Hanover already built this</h3>
+    <p>This is the single most important fact on the call, and it reframes everything.</p>
+    <p>Dick Lavey, their COO and CEO-elect, on the Q1 2026 earnings call:</p>
+    <blockquote>"this ingestion and triage agent, that will help us receive, codify, and synthesize submissions"</blockquote>
+    <blockquote>"we have agents that are built to help us synthesize really complex contracts, medical records, claims files… These documents can be 100 to 300 pages long. What used to take hours now takes minutes."</blockquote>
+    <p>CEO Jack Roche, on the same call, described an "enterprise ingestion foundation, now used across many underwriting, customer service, and claims operations," and said Hanover is "intentionally building reusable AI capabilities… to reduce complexity."</p>
+    <p>Their May 2026 investor deck lists "Document Summarization" and "AI-Enabled Triage" as executed or in progress (p.21). They've licensed Foundation AI for unstructured document extraction. ClaimCenter has been in production since 2007.</p>
+    <p>So the real competitor here isn't FurtherAI or Liberate. It's Hanover's own roadmap. Any pitch that opens with "we can read your documents" is answering a question their COO has already told investors he solved.</p>
+  </section>
+
+  <!-- ============ PART 1 ============ -->
+  <section id="part1">
+    <h2><span class="partno">Part 1</span> Landscape scan</h2>
+
+    <h3>Who's actually in the room</h3>
+    <p>I looked at the two vendors named in the brief, plus three more I think matter more.</p>
+
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Vendor</th><th scope="col">What they actually sell</th><th scope="col">Threat here</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>FurtherAI</td><td>Submission processing. $25M Series A (a16z, Oct 2025)</td><td class="threat t-low">Low</td></tr>
+          <tr><td>Liberate</td><td>Voice/SMS/email FNOL capture. $50M Series B (Battery, Oct 2025)</td><td class="threat t-mid">Positional</td></tr>
+          <tr><td>Roots (Bevaya)</td><td>Guidewire-validated ClaimCenter document indexing</td><td class="threat t-high">High</td></tr>
+          <tr><td>Indico Data</td><td>Claims and underwriting ingestion. Guidewire is an investor</td><td class="threat t-mid">Medium</td></tr>
+          <tr><td>CCC / internal</td><td>Demand-package evaluation, and Hanover's own team</td><td class="threat t-high">Highest</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>A few notes on why I've scored them that way.</p>
+
+    <p><strong>FurtherAI lists claims but sells submissions.</strong> Every named logo on their site is an MGA, broker, or program manager — Leavitt Group, McGowan Excess Casualty, Euclid, Accelerant, Upland, RMA, Novacore. Not one carrier claims department.</p>
+
+    <p><strong>Liberate is a real threat, just not a direct one.</strong> Voice and SMS FNOL capture is conversational, not inbound document triage, so they compete for the same budget line and the same executive sponsor without competing for the same work. Worth knowing: Marcus Ryu, Guidewire's co-founder, sits on their board, which buys meetings Notch can't get.</p>
+
+    <p><strong>Roots is the one I'd actually worry about.</strong> Their Document Indexing Accelerator went live on the Guidewire ClaimCenter Marketplace on 7 January 2026, promising to "classify more than 70 document types with 98%+ accuracy and extract data directly into ClaimCenter." For a shop that's run ClaimCenter for nineteen years, the Marketplace <em>is</em> the discovery channel. If there's a third vendor on this buyer's list, it's probably this one.</p>
+
+    <p><strong>And the two that can kill the deal without ever showing up as competitors</strong> are Hanover's internal build and CCC's Medhub for Casualty, which is purpose-built for "workflows supporting the evaluation of demand packages." Roughly 80% of Hanover's auto physical damage settles through virtual appraisal, so CCC is almost certainly already under contract. That makes "just add Medhub to the existing agreement" a procurement-free path to no.</p>
+
+    <h3>What every vendor says, so none of it lands</h3>
+
+    <p><strong>"Purpose-built for insurance."</strong> Liberate says "insurance-native AI agents." FurtherAI says "insurance in its DNA." Notch says "AI Built for Regulated Industries." Nobody running a 1,400-person claims org is shopping for domain understanding.</p>
+
+    <p><strong>One big percentage, no denominator.</strong> Liberate publishes both 80% and 88% for the same metric on two different pages. FurtherAI headlines "90% of claims automated" while the body of that same page says "&gt;90% of <em>intake</em> runs automatically." This buyer knows that 90% of the easiest decile is 9%.</p>
+
+    <p><strong>"99% accuracy."</strong> Universal, and always measured on the vendor's own corpus. Texas Bulletin B-0036-20 is why it's worthless: carriers are "responsible for the accuracy of the data used in… claims handling – even if the data is provided by a third party." The carrier eats your error. Only accuracy on <em>their</em> documents counts.</p>
+
+    <p><strong>"Full audit trail."</strong> Everyone says it, nobody defines it. The concrete version, which nobody offers, is what NAIC Model 902 §4 actually requires: each document noted "as to date received, date processed or date mailed."</p>
+
+    <p><strong>"Deployed in weeks."</strong> Notch's own site says 4–6 weeks in one place, 3–6 in another, and "as little as 7 weeks" in a third. Anyone who's lived through a Guidewire program knows the binding constraint is third-party risk review, not vendor build time.</p>
+
+    <h3>Where a challenger could own ground</h3>
+
+    <p><strong>The clock, not the content.</strong> Every vendor's atomic unit is the document: classify it, extract it. Nobody has claimed the <em>obligation</em> — which of these has a statutory clock running, and how many hours are left. Only two players are anywhere near this (CLARA's July 2026 DocIntel Pro, and CCC's Medhub).</p>
+
+    <p><strong>Selectivity over comprehensiveness.</strong> Owl sells "it reads what no one has time to read." Wisedocs sells "1,500+ medical document types." Hyperscience sells "nearly 1.5 million pages." Everyone sells volume as a virtue. Nobody sells deliberately ignoring most of it — which matters here specifically, because Lavey has already publicly claimed the summarization win.</p>
+
+    <p><strong>Arrival provenance.</strong> Every vendor's story starts once the document is already sitting in a queue. Nobody sells proof of when it arrived and who touched it, in a form that survives a market conduct exam.</p>
+
+    <p><strong>The exception queue.</strong> Nobody publishes what happens to the documents the system won't touch, or admits that automating the easy ones concentrates everything hard onto your best adjusters.</p>
+  </section>
+
+  <!-- ============ PART 2 ============ -->
+  <section id="part2">
+    <h2><span class="partno">Part 2</span> The message</h2>
+
+    <h3>Positioning statement</h3>
+    <div class="thesis">
+      <p class="lede">Claims doesn't have a document problem. It has an ordering problem.</p>
+      <p>For claims leaders whose inbound documents arrive through every channel at once, Notch is the intake layer that orders work by consequence rather than by arrival time. Unlike document AI built for submission intake — which is tuned to surface <em>opportunity</em> — Notch is tuned to surface <em>exposure</em>: the time-limited demand, the statutory clock, the coverage signal, before they age. It runs inside the carrier's own SOPs with full traceability, and its agents never make coverage or legal decisions. They make sure the right file reaches the right adjuster while there's still time to act.</p>
+    </div>
+
+    <h3>Why I'd bet the call on this</h3>
+    <p>The instinct with any claims automation pitch is to sell efficiency. At Hanover that's the wrong line on the income statement, and I think it's how you lose the deal.</p>
+    <p>Their expense ratio is 31.1% against an industry 25.2%. That looks like an opportunity until you understand <em>why</em> it's high: 33 offices across 23 states and an independent-agency promise they can't centralize away from. It's structural. You will not fix it with claims mail, and offering to try tells the buyer you don't understand their business.</p>
+    <p>Meanwhile their loss and LAE ratio is 60.5% against an industry 71.2% — dramatically <em>better</em>, which means the conventional levers there are already pulled. What's left in a best-in-class loss ratio is the tail. And the tail is visible in their own filings: umbrella and GL gross reserves went from $662.9M to $753.9M to $869.9M, up 31% in two years. Commercial auto is up 18%. Both are developing adversely, currently subsidized by favorable Specialty development. Roche's own words: "The severity of liability cases… are dramatically higher than they were historically."</p>
+    <p>That's the pressure point, and it's where the clock argument lives. Submission triage ranks by opportunity — Lavey said as much, describing "70,000 submissions in E&amp;S last year, a portion of which is frankly missed opportunity because of underwriter capacity." Claims triage has to rank by consequence instead.</p>
+    <p>Here's the crux: a model tuned to surface your best submissions will happily bury a time-limited demand, because on every feature that model was trained to weight, that document looks like low-value inbound mail. That's the gap an ingestion foundation built for summarization doesn't close, and it's why this is a genuinely different problem rather than a configuration project.</p>
+
+    <h3>Three core messages</h3>
+
+    <div class="msg">
+      <p class="msg-line">1. Order, not speed. The clock is the unit of triage.</p>
+      <p class="say">"Your queue is sorted by when things arrived, not by what they cost you."</p>
+      <p><span class="tag">Proof</span>The fact sheet's "email and document packet intake, hierarchical classification, time-sensitive demand detection, deadline prioritization." That last phrase is the only line on the sheet no competitor's public copy claims.</p>
+      <p><span class="tag">Why it lands</span>Georgia's O.C.G.A. § 9-11-67.1 gives at least 30 days to accept. California CCP § 999.1 gives 30–33. Miss one and the policy limit stops being a ceiling. In <em>First Acceptance v. Hughes</em>, $25K limits produced a $5.3M judgment. In <em>Harvey v. GEICO</em>, $100K limits produced $9.2M — despite the carrier tendering limits two days after the accident, because of one mishandled request inside the file.</p>
+    </div>
+
+    <div class="msg">
+      <p class="msg-line">2. Inside your rules, not on top of them.</p>
+      <p class="say">"It runs your SOPs. It doesn't have opinions about coverage."</p>
+      <p><span class="tag">Proof</span>"Agents do not make adjudication or legal decisions… deterministic validation layers, configurable guardrails (based on the customer's SOPs), and full traceability."</p>
+      <p><span class="tag">Why it lands</span>The NAIC Model Bulletin's proportionality factor (iii) is literally "the extent to which humans are involved in the final decision-making process." Massachusetts and Michigan — Hanover's two largest states, at 8.0% and 18.7% of net written premium — have both adopted it. Narrow scope mechanically reduces <em>their</em> compliance burden. This is a gate-opener rather than a wedge, so I'd deploy it in the back half of the call.</p>
+    </div>
+
+    <div class="msg">
+      <p class="msg-line">3. Prove it before you buy it, on your documents, against your adjusters.</p>
+      <p class="say">"Run it in shadow mode on 90 days of closed files. If it doesn't beat your current surface time, we've cost you nothing."</p>
+      <p><span class="tag">Proof</span>"4–6 weeks average to production for first workflow," system-of-record integration, SOC 2 Type 2, ISO 27001, US-only data residency.</p>
+      <p><span class="tag">Why it lands</span>NAIC Model Bulletin §3.4 names "measuring performance against expert review" as acceptable validation. So the pilot design is itself a compliance artifact they need whether or not they buy Notch. Of the three, this is the message I'd fight hardest to keep — for a reason I'll come back to in the wrap-up.</p>
+    </div>
+
+    <h3>Three things I deliberately left out</h3>
+
+    <h4>The contact-centre metrics</h4>
+    <p>"70–73% autonomous resolution," "33% reduction in repeat callers," "15–20% CSAT/NPS improvement." The autonomous-resolution figure comes from a <em>voice</em> FNOL deployment on 15–20 minute phone calls. Carrying a voice containment rate into a document-triage conversation is probably the single most damaging move available on this call. It also contradicts the best line on the fact sheet — that agents don't make adjudication decisions — and a sharp buyer catches both in one meeting.</p>
+    <p>The sharpest specific: Hanover publishes a 71% claims NPS on p.23 of its own investor deck. Offering a 15–20% NPS lift to a 71-NPS claims org proves you didn't read it.</p>
+
+    <h4>Phoenix Insurance, unprompted</h4>
+    <p>It's the only insurance logo, and every instinct says lead with it. But it's an investor-customer, under a single national regulator, in compulsory motor, sold direct. That's about as far from US complex liability as P&amp;C gets. Volunteering it invites "so you have no US carrier references" on a first call. And Notch's own CEO has already told Calcalist that it's "Phoenix, which is also an investor" — so if the buyer's analyst finds that sentence after the AE presented it as arm's-length proof, a weak reference becomes a trust problem.</p>
+    <p>What I would use is the substance of Gil Tamir's standard: explain every decision, keep it under control, trust that it's consistently accurate. That's a bar Notch can invite judgment against. But disclose the investor relationship first, or don't raise it at all.</p>
+
+    <h4>"The AI Operating System for Regulated Industries," and the whole platform argument</h4>
+    <p>This is genuinely Notch's strongest structural case against point solutions. It's also, <em>at this account specifically</em>, an argument against buying Notch. Roche has publicly committed to reusable capabilities that reduce complexity. Leading with "operating system" hands them their own rebuttal and routes the AE to the innovation team instead of a business owner. Hold it for call three, once someone in claims owns a metric.</p>
+  </section>
+
+  <!-- ============ PART 3 ============ -->
+  <section id="part3">
+    <h2><span class="partno">Part 3</span> The asset</h2>
+
+    <h3>What I'd build</h3>
+    <p><strong>"The Ten-Day Clock" — a one-page, two-sided first-call working page.</strong> Side A is buyer-facing and gets filled in <em>during</em> the call. Side B is the AE's operating instructions.</p>
+    <p>The AE asked two questions — what do I say, and what do I bring — and those are normally two separate artifacts. Here one object does both, because the page <em>is</em> the sequence. He works down it instead of memorizing it.</p>
+    <p>But the real reason for this format is that it's the only one that survives "we already built this." A one-pager, a talk track, and a battlecard are all ways of describing a capability, and the moment the AE describes document ingestion, Lavey's "what used to take hours now takes minutes" is already the rebuttal. A worksheet doesn't describe a capability. It audits a process, and you can't rebut an audit of your own workflow with a slide about your roadmap.</p>
+    <p>It also turns Notch's biggest weakness into an asset. A worksheet needs no reference customer, because its persuasive force comes from Hanover's own published intake architecture and from the blanks the buyer can't fill. The proof is his silence, not our logo wall.</p>
+    <p><strong>I rejected the battlecard.</strong> It fights comparisons this buyer hasn't made yet, it tells him what to go ask the other two vendors, and the competitor it most needs to beat — the internal build — can't be attacked on a card without insulting the person across the table.</p>
+
+    <div class="worksheet">
+      <div class="side-label">Side A · buyer-facing</div>
+
+      <div>
+        <h4 style="margin-top:0">The frame</h4>
+        <p style="margin-top:0.5rem"><em>A time-limited demand with a ten-day response window arrives at The Hanover through at least six channels, one of which is a fax line shared by ten claim queues. Everything that happens after that is a race nobody is currently timing.</em></p>
+      </div>
+
+      <div>
+        <h4>What changed on the other side of the table</h4>
+        <p class="aside" style="margin-top:0.5rem"><em>Deliberately about the market, not about them. That's what makes it safe to say to a stranger in the first ten minutes.</em></p>
+        <p style="margin-top:0.6rem">EvenUp has raised roughly $385M at a $2B+ valuation and processes 10,000 cases weekly across 2,000+ plaintiff firms. Their own headline metric is "+69% Likelihood of Hitting Policy Limit." Add Supio ($91M) and Eve ($164M, 1,400+ firms).</p>
+        <p style="margin-top:0.6rem">That's roughly $640M of venture capital deployed specifically to increase the volume, polish, and page-density of what lands in your adjusters' queues. The cost of <em>producing</em> a well-built demand package has gone to nearly zero. The cost of <em>reading</em> one has not.</p>
+      </div>
+
+      <div>
+        <h4>The path a demand takes today — fill this in with me</h4>
+        <ol class="fill" style="margin-top:0.7rem">
+          <li>Arrival channel mix — portal / <code>firstreport@hanover.com</code> / fax 800-399-4734 / fax 508-926-5660 ("non-first reports," shared across PIP/MedPay, BI, GL, property, WC, subrogation, marine, appraisal, APD, total loss) / agent via TAP / mail <span class="blank"></span>%</li>
+          <li>Hours from arrival to association with the correct claim file <span class="blank"></span></li>
+          <li>Who reads page 1 first <span class="blank"></span></li>
+          <li>How a ten-day deadline buried on page 84 of a 200-page packet surfaces today <span class="blank"></span></li>
+          <li>Time-limited demands received per month, against 325,000 claims a year <span class="blank"></span></li>
+          <li>How you'd know today if one was missed <span class="blank"></span></li>
+        </ol>
+        <p class="source-note" style="margin-top:0.95rem">Every channel above comes from Hanover's own agent-facing Claim Leadership Contacts sheets (updated 1/2026) and published claim guides — including the A&amp;E instruction to email "ALL SUIT PAPERS, DEMAND LETTERS OR OTHER CLAIM DOCUMENTS" to <code>msuarez@hanover.com</code>, an individual employee's mailbox.</p>
+      </div>
+
+      <div>
+        <h4>Three questions worth asking all three vendors, and your own team</h4>
+        <ol class="prose" style="margin-top:0.7rem">
+          <li>Not "what's your accuracy," but <strong>"what's your recall on the documents that carry a deadline, measured on our files against our adjusters?"</strong> Precision is a cost story. Recall is the liability story. They are not the same number.</li>
+          <li><strong>"What happens to the documents you're not confident about — where do they queue, and who ends up holding them?"</strong></li>
+          <li><strong>"What evidence do you produce, per document, of date received and date actioned?"</strong> <span class="aside">(NAIC Model 902 §4. And in May 2026 the California DOI cited State Farm for 398 violations across 114 of 220 sampled files, every one of them timeliness.)</span></li>
+        </ol>
+      </div>
+
+      <div>
+        <h4>The ask</h4>
+        <p style="margin-top:0.5rem">Not a demo. A 90-day shadow run on closed files: Notch scores them, nobody acts on the output, and we compare surface-time against what actually happened. Under NAIC Model Bulletin §3.4, "measuring performance against expert review" is validation they need for their AIS program regardless of what they buy.</p>
+      </div>
+    </div>
+
+    <div class="worksheet">
+      <div class="side-label">Side B · AE operating notes</div>
+
+      <div>
+        <h4 style="margin-top:0">Open with, roughly verbatim</h4>
+        <p class="say" style="margin-top:0.6rem">"Before I tell you anything about us — I read your Q1 call. Dick Lavey said you've got agents summarizing 200-page claims files and what took hours now takes minutes. So I don't think you have a document-reading problem. I think you might have a different one, and I'd like ten minutes to find out if I'm wrong."</p>
+      </div>
+
+      <div>
+        <h4>Do not say</h4>
+        <ul class="killlist" style="margin-top:0.65rem">
+          <li>autonomous resolution</li>
+          <li>repeat callers</li>
+          <li>CSAT/NPS</li>
+          <li>20M interactions</li>
+          <li>"AI Operating System"</li>
+          <li>"purpose-built for insurance"</li>
+          <li>99% accuracy</li>
+          <li>Phoenix</li>
+          <li>any competitor's name</li>
+        </ul>
+        <p class="aside" style="margin-top:0.7rem">Phoenix only if asked, and then disclose the investment first.</p>
+      </div>
+
+      <div>
+        <h4>Three landmines, with the honest answer to each</h4>
+
+        <div class="objection">
+          <p class="q">"We already have an enterprise ingestion foundation. Why wouldn't we just extend it?"</p>
+          <p class="a">"You probably should, for summarization. My question is narrower: was it tuned to rank by opportunity or by consequence? Because those two weight the same document very differently."</p>
+          <p class="aside">Don't fight this objection. Scope around it.</p>
+        </div>
+
+        <div class="objection">
+          <p class="q">"Who else in P&amp;C runs this in production? Name one."</p>
+          <p class="a">"In claims, in the US, I can't name one. There's a major US carrier doing time-demand triage on our platform that I can describe but not name. That's the honest answer, and it's why I'm proposing you measure us on your own closed files rather than take a reference on faith."</p>
+          <p class="aside">This is Notch's weakest moment on the call. The only thing that survives it is not flinching.</p>
+        </div>
+
+        <div class="objection">
+          <p class="q">"Roots has a Guidewire-validated ClaimCenter accelerator. Do you?"</p>
+          <p class="a">"Not today."</p>
+          <p class="aside">Then move straight to the shadow run.</p>
+        </div>
+      </div>
+
+      <p class="exit"><strong>This call succeeded if</strong> you leave with their number for line 5, the name of whoever owns intake, and a date for the shadow-run scoping session. Nothing else counts.</p>
+    </div>
+  </section>
+
+  <!-- ============ WRAP ============ -->
+  <section id="wrap">
+    <h2><span class="partno">Last</span> Wrap-up</h2>
+
+    <h3>If I had a week instead of two hours</h3>
+    <ol class="steps">
+      <li><div><strong>Close the evidence gap that decides this deal.</strong> Notch's demand-detection capability has no product page, no case study, no metric, and one anonymous sentence repeated across four blog posts. Meanwhile CLARA shipped a productized version in July 2026 and CCC's Medhub targets the same workflow. I'd spend day one with the team behind that unnamed US carrier deployment, getting a recall number, a document mix, and permission for an anonymized proof point. Without it, this frame wins a first call and loses a bake-off — and I'd rather say that now than discover it at the reference check.</div></li>
+      <li><div><strong>Reconcile the contradictions before a buyer finds them.</strong> The Platform video shows "Coverage decision, reserves and fraud check → Approve, deny, or escalate" on screen, which a claims VP will read directly against "agents do not make adjudication or legal decisions." Deployment time is quoted three different ways; interaction counts two ways. These are cheap to fix and expensive to get caught on.</div></li>
+      <li><div><strong>Build the claims-side story that doesn't exist yet.</strong> The public document-ingestion page is written for underwriting — the example workflow ends at "underwriter receives structured file" and the headline metric is conversion rate. Same engine, wrong buyer. That's a page, not a repositioning.</div></li>
+      <li><div><strong>Decide the unit of proof, then instrument it.</strong> "Deadlines surfaced before X hours remaining" is a metric Notch could own and nobody currently publishes. Define it, get one customer to validate it, put it on the site.</div></li>
+      <li><div><strong>Guidewire Marketplace validation.</strong> For a ClaimCenter shop of nineteen years, this is a channel, not a badge. It's also the specific thing Roots has and Notch doesn't.</div></li>
+      <li><div><strong>Then the durable assets:</strong> a discovery guide, the shadow-run playbook as a repeatable motion, and a competitive brief that treats the internal build as the primary competitor.</div></li>
+    </ol>
+
+    <h3>How I used AI</h3>
+    <p>Heavily, and it's most of the reason this fits in the time box.</p>
+    <p>I used Claude to run a parallel research fleet — about a dozen agents across Notch's live site, competitor copy, Hanover's 10-K, proxy, investor deck and four earnings-call transcripts, NAIC and state DOI primary sources, and case law. Standing instruction to every agent: quote verbatim, cite a URL, and mark anything unverified rather than fill the gap.</p>
+    <p>I then ran an adversarial pass in the voice of a skeptical claims VP against my own draft. That's what killed my first wedge — a cost-per-touch efficiency story — and surfaced the loss-ratio-versus-expense-ratio argument that replaced it.</p>
+    <p>What I didn't delegate: the choice of wedge, the decision to omit the contact-centre metrics, and the judgment that Hanover's internal build is the real competitor. The research surfaced the Lavey quotes. Deciding they reframed the entire call was mine.</p>
+
+    <h3>Where I ran out of road</h3>
+    <p>I couldn't access the two product videos, since Vimeo blocks automated access. So Part 2 is written from the fact sheet and public site only. If the Platform video does contradict the "no adjudication decisions" line the way the still frames suggest, message 2 needs rework.</p>
+    <p>I didn't model the ROI case. I'd want Hanover's LAE-per-claim before putting a number in front of a CFO who has publicly declined to give forward expense guidance.</p>
+    <p>And I haven't verified whether Notch can ingest a <strong>fax</strong> queue. That matters, because fax 508-926-5660 is demonstrably where Hanover's supplemental documents arrive, and the fact sheet only says "email and document packet intake." That's a question for the AE to ask internally before the call, not a claim to make on it.</p>
+  </section>
+
+  <footer>
+    Prepared for Jack Mackey · Product marketing take-home · The Hanover Insurance Group
+  </footer>
+
+</article>
