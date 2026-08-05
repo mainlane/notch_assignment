@@ -64,10 +64,10 @@ The ones to worry about are the ones that never show up as a bid. Roots is alrea
 
 ### Open ground a challenger could own
 
-- **The deadline, not the document.** Every vendor sorts documents by what they *are*. Nobody sorts them by what's about to *expire*. Only two companies are anywhere near this.
+- **The deadline, not the document.** Every vendor sorts documents by what they *are* — a medical record, a police report. Nobody sorts by which ones have a legal clock running that the insurer can miss. Only CLARA Analytics and CCC are anywhere close.
 - **Reading less, not more.** Everyone advertises volume: "1,500+ document types," "nearly 1.5 million pages." Nobody offers to deliberately skip most of it — which is the only pitch that works on a buyer whose COO has already claimed the summarizing win.
-- **Proof of when it arrived.** Every vendor's story starts once the document is already in a queue. Nobody sells evidence of when it landed and who touched it, which is exactly what a regulator's audit asks for.
-- **The exception queue.** Nobody says what happens to the documents the system won't touch, or admits that automating the easy ones dumps everything hard onto your best adjusters.
+- **Proof of when it arrived.** When a regulator audits an insurer, it checks whether the company responded on time — which means proving when each document showed up and when someone acted on it. Every vendor's product starts once the document is already sitting in a queue. Nobody creates the arrival record itself.
+- **The exception queue.** Every system has documents it won't touch — odd formats, edge cases — and hands those to a person. If the software takes the easy 80%, what's left for your adjusters is hard cases, all day. No vendor mentions this, let alone offers a plan for it.
 
 ---
 
