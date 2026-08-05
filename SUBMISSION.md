@@ -2,70 +2,60 @@
 
 Product marketing take-home, prepared for Jack Mackey.
 
-*Time spent: about 2h50m against the 3h cap. Where I ran out of road, I've said so rather than padded.*
+*About 2h50m against the 3h cap. I'm new to insurance, so I've stuck to claims I can defend and flagged what I couldn't verify.*
 
 ---
 
 ## The short version
 
-- Hanover has already built AI that reads and summarizes long claims documents. Their COO said so on the earnings call. The competitor here is their own roadmap.
-- So the pitch can't be "we read your documents." It has to be the thing summarizing doesn't fix: knowing which document has a deadline attached, before it passes.
-- And don't sell it as saving money. Hanover's costs are high for reasons claims mail can't fix. Sell it as preventing expensive misses — their payouts on liability claims are climbing fast.
-- The asset is a worksheet, not a one-pager. A one-pager describes what we do, and they'll say they already do it. A worksheet asks about their process, and the blanks they can't fill are the pitch.
-- Notch's weak point here is proof. There's no public evidence it does the one thing this pitch rests on. I've said where I'd get it, and what happens if we can't.
+- Hanover has already built AI that reads and summarizes long claims documents. Their COO said so on an earnings call. The competitor here is their own roadmap.
+- So the pitch can't be "we read your documents." It has to be the part summarizing doesn't fix: which document has a deadline on it.
+- Don't sell it as saving money. Sell it as avoiding one catastrophic miss.
+- Bring a worksheet, not a one-pager. A one-pager describes what we do, and they'll say they already do it. A worksheet asks about their process, and the blanks they can't fill are the pitch.
+- Notch's weak spot is proof. There's no public evidence it does the one thing this pitch rests on.
 
 ---
 
-## Before Part 1: what changes the pitch
+## What changes the pitch
 
-### Hanover has already built a version of what we're selling
-
-On their Q1 2026 earnings call, COO and CEO-elect Dick Lavey described AI agents Hanover already runs that read long claims files and medical records:
+On their Q1 2026 earnings call, Hanover's COO described AI the company already runs that reads long claims files and medical records:
 
 > "These documents can be 100 to 300 pages long. What used to take hours now takes minutes."
 
-CEO Jack Roche called it a foundation already in use across underwriting, customer service, and claims. Their investor deck lists document summarization and AI triage as done or in progress.
+Their CEO called it a foundation already used across underwriting, customer service, and claims.
 
-In short: they can already read a 200-page file and tell you what's in it.
+So Hanover can already read a 200-page file and tell you what's in it. If the AE opens with "we can read your documents," he's answering a question their COO has publicly said he solved.
 
-So the competitor on this call isn't FurtherAI or Liberate. It's Hanover's own roadmap. If the AE opens with "we can read your documents," he's answering a question their COO has already told investors he solved.
-
-### One prep note on the title
-
-Hanover has no VP of Claims Operations. Two SVPs split the work: Carmen Sharp owns claim intake and compliance, Kiran Mallavarapu owns strategy and vendor selection. Worth establishing which one the contact reports to in the first five minutes — Mallavarapu sits on the boards of two legal-document-automation companies, so he already knows this category well.
+**One prep note.** Hanover has no VP of Claims Operations. Two SVPs split the work — one owns intake and compliance, the other owns strategy and vendor selection. Worth finding out which one the contact reports to, because the second sits on the boards of two legal-document-automation companies and already knows this category.
 
 ---
 
 ## Part 1 — Landscape
 
-### The vendors
-
-The brief names two. Three others matter more.
-
 | Vendor | What they actually do | Threat |
 |---|---|---|
 | **FurtherAI** | Reads applications for the teams that write policies | Low |
-| **Liberate** | Handles claim calls and texts by voice and chat, not documents | Low |
+| **Liberate** | Handles claim calls and texts, not documents | Low |
 | **Roots (Bevaya)** | Sorts and files claim documents. Already in Guidewire's app store | High |
 | **Indico Data** | Same job as Roots. Guidewire is an investor | Medium |
 | **CCC** | Already reads demand packages. Hanover almost certainly pays them today | High |
 | **Hanover's own team** | Already built it | Highest |
 
-The two named in the brief aren't really competing for this work. The real threats never show up as a bid: Roots is already in the app store Hanover shops from, CCC almost certainly has a contract (about 80% of Hanover's auto damage claims run through their system), and Hanover's own team can just extend what they built.
+The two named in the brief aren't really competing for this work. The real threats never show up as a bid: Roots is already in the app store Hanover shops from, CCC almost certainly has a contract, and Hanover's own team can just extend what they built.
 
 ### Claims that have become wallpaper
 
-- **"Purpose-built for insurance."** Liberate, FurtherAI, Roots and Notch all say a version of it on their homepages. Nobody running a 1,400-person claims department is shopping for that.
-- **One big percentage with nothing behind it.** Liberate publishes both 80% and 88% for the same metric on two different pages. FurtherAI headlines "90% of claims automated," then says in its own body copy that it means 90% of *intake* — the first step, not the claim.
-- **"99% accuracy."** Measured on documents the vendor picked, not yours. And when it's wrong, the carrier is the one who answers for it.
-- **"Deployed in weeks."** Liberate says six weeks on one page, eight on another, 90 days in a third, and four months in a fourth. Anyone who has installed software at a carrier knows the delay is the security review, not the build.
+- **"Purpose-built for insurance."** Liberate, FurtherAI, Roots and Notch all say a version of it. Nobody running a claims department is shopping for that.
+- **A big percentage with nothing behind it.** Liberate publishes 80% and 88% for the same metric on two different pages. FurtherAI's "90% of claims automated" turns out to mean 90% of *intake* — the first step, not the claim.
+- **"99% accuracy."** Measured on documents the vendor picked, not yours. And the insurer answers for the error either way.
+- **"Deployed in weeks."** Liberate's own site gives four different timelines, from six weeks to four months.
 
 ### Open ground a challenger could own
 
-- **The deadline, not the document.** Every vendor sorts documents by what they *are* — a medical record, a police report. Nobody sorts by which ones have a legal clock running that the insurer can miss. Only CLARA Analytics and CCC are anywhere close.
-- **Reading less, not more.** Everyone advertises volume: "1,500+ document types," "nearly 1.5 million pages." Nobody offers to deliberately skip most of it — which is the only pitch that works on a buyer whose COO has already claimed the summarizing win.
-- **Proof of when it arrived.** When a regulator audits an insurer, it checks whether the company responded on time — which means proving when each document showed up and when someone acted on it. Every vendor's product starts once the document is already sitting in a queue. Nobody creates the arrival record itself.
-- **The exception queue.** Every system has documents it won't touch — odd formats, edge cases — and hands those to a person. If the software takes the easy 80%, what's left for your adjusters is hard cases, all day. No vendor mentions this, let alone offers a plan for it.
+- **The deadline, not the document.** Everyone sorts documents by what they *are*. Nobody sorts by which ones have a legal clock running. Only CLARA Analytics and CCC are close.
+- **Reading less, not more.** Everyone advertises volume. Nobody offers to deliberately skip most of it — the only pitch that works on a buyer who has already solved summarizing.
+- **Proof of when it arrived.** Regulators check whether an insurer responded in time, which means proving when each document showed up. Every vendor's product starts after it's already in a queue.
+- **The exception queue.** Every system hands the documents it won't touch back to a person. If software takes the easy 80%, adjusters get hard cases all day. Nobody mentions this.
 
 ---
 
@@ -75,157 +65,114 @@ The two named in the brief aren't really competing for this work. The real threa
 
 > **Claims doesn't have a document problem. It has an ordering problem.**
 >
-> For claims teams whose documents arrive through every channel at once, Notch sorts the incoming pile by what it will cost you, not by when it showed up. Document AI built for new business is tuned to spot opportunity. Notch is tuned to spot exposure — the letter with a deadline, the case about to get expensive — before it ages. It follows the carrier's own rules, keeps a record of every step, and never decides coverage. It gets the right file to the right adjuster while there's still time to act.
+> For claims teams whose documents arrive through every channel at once, Notch sorts the incoming pile by what it will cost you, not by when it showed up. Document AI built for new business is tuned to spot opportunity. Notch is tuned to spot exposure — the letter with a deadline, the case about to get expensive — before it ages. It follows the carrier's own rules, keeps a record of every step, and never decides coverage.
 
-### Why I'd bet the call on this
+### Why this angle
 
-The instinct is to sell this as a cost saver. At Hanover that's the wrong pitch, and I think it loses the deal.
+The instinct is to sell claims software as a cost saver. I think that loses this deal.
 
-Their overhead is high, but for a reason. They run 33 offices across 23 states to stay close to the independent agents who sell their policies. That's a strategic choice, not waste, and claims mail won't change it.
+Hanover's overhead is high, but for a reason: they run 33 offices across 23 states to stay close to the independent agents who sell their policies. That's a strategic choice, not waste. What they're already good at is controlling what they pay out — so the easy savings are gone.
 
-What Hanover is unusually good at is controlling what it actually pays out — which means the easy savings there are already gone. What's growing is the expensive tail. The money they've set aside for large liability lawsuits rose 31% in two years, and their CEO says the severity of those cases is "dramatically higher than they were historically."
+What's growing is the expensive tail. The money set aside for large liability lawsuits rose 31% in two years, and their CEO says these cases are "dramatically higher" in severity than historically.
 
-That's where a missed deadline turns into a very large number. And here's the crux: software built to spot your best new business will bury a deadline letter, because to that software it looks like ordinary mail. That's the gap summarizing doesn't close.
+That's where one missed deadline becomes a very large number. And here's the crux: software built to spot your best new business will bury a deadline letter, because to that software it looks like ordinary mail.
 
 ### Three core messages
 
 **1. Sort by deadline, not by arrival.**
-
-*Say it as:* "Your queue is sorted by when things arrived, not by what they cost you."
-
-*Proof:* Notch's fact sheet is the only one that lists "time-sensitive demand detection, deadline prioritization." No competitor claims it publicly.
-
-*Why it lands:* Some states give an insurer as little as 30 days to respond to a settlement demand, and missing it means the policy limit stops protecting you. In *Harvey v. GEICO*, a $100,000 policy ended in a $9.2M judgment — even though the insurer paid the full limit two days after the accident — because of one mishandled request buried in the file.
+*"Your queue is sorted by when things arrived, not by what they cost you."*
+Notch's fact sheet is the only one listing "time-sensitive demand detection, deadline prioritization." Some states give an insurer as little as 30 days to answer a settlement demand. In *Harvey v. GEICO*, a $100,000 policy ended in a $9.2M judgment — even though the insurer paid the full limit two days after the accident — because of one mishandled request in the file.
 
 **2. It works inside your rules.**
-
-*Say it as:* "It runs your procedures. It doesn't have opinions about coverage."
-
-*Proof:* "Agents do not make adjudication or legal decisions," plus guardrails built on the customer's own procedures and a record of every step.
-
-*Why it lands:* Regulators judge insurance AI partly on how involved humans stay in the final decision. Massachusetts and Michigan, Hanover's two biggest states, both use that standard. A narrow tool reduces their compliance burden instead of adding to it. Save this for the back half of the call — it opens the gate, it doesn't win the deal.
+*"It runs your procedures. It doesn't have opinions about coverage."*
+Regulators judge insurance AI partly on how involved humans stay in the final decision, so a narrow tool reduces Hanover's compliance burden rather than adding to it. This opens the gate; it doesn't win the deal. Save it for the back half.
 
 **3. Prove it before you buy it.**
-
-*Say it as:* "Run it in shadow mode on 90 days of closed files. If it doesn't beat your current surface time, we've cost you nothing."
-
-*Proof:* first workflow live in 4–6 weeks, connects to their existing claims system, SOC 2 and ISO 27001 certified, data stays in the US.
-
-*Why it lands:* regulators accept "measuring performance against expert review" as valid testing, so the pilot produces documentation Hanover needs whether or not they buy. This is the message I'd fight hardest to keep, for a reason I'll come back to at the end.
+*"Run it on 90 days of closed files. Nobody acts on the output. If it doesn't beat your current surface time, we've cost you nothing."*
+Regulators accept measuring AI against expert review as valid testing, so the pilot produces documentation Hanover needs whether or not they buy. This is the message I'd fight hardest to keep.
 
 ### Three things I deliberately left out
 
-**The call-centre numbers.** "70–73% autonomous resolution," "33% fewer repeat callers," "15–20% CSAT/NPS improvement." These come from voice deployments — AI answering 15-to-20-minute phone calls. Carrying a phone metric into a document conversation is the most damaging move available here, and it contradicts Notch's own best line, that its agents don't make claim decisions. Sharpest detail: Hanover publishes a 71% claims satisfaction score in its own investor deck. Offering a 15–20% lift on that proves you didn't read it.
+**The call-centre numbers** — "70–73% autonomous resolution," "15–20% CSAT/NPS improvement." These come from AI answering phone calls, not reading documents. Carrying a phone metric into this conversation is the most damaging move available, and it contradicts Notch's own line that its agents don't make claim decisions. Hanover also publishes a 71% claims satisfaction score in its own investor deck — offering a 15–20% lift on that proves you didn't read it.
 
-**Phoenix Insurance, unprompted.** It's the only insurance logo, and instinct says lead with it. But Phoenix is an investor in Notch, sells direct rather than through agents, and writes compulsory motor cover under a single national regulator — about as far from US liability claims as insurance gets. Raising it invites "so you have no US carrier references." Worse, Notch's CEO already told the press it's "Phoenix, which is also an investor." If the buyer's analyst finds that after the AE presented it as independent proof, a weak reference becomes a trust problem. Disclose the investment first or don't raise it.
+**Phoenix Insurance, unprompted** — the only insurance logo, and instinct says lead with it. But Phoenix is an investor in Notch, sells direct rather than through agents, and operates under a single national regulator. Raising it invites "so you have no US carrier references." And Notch's CEO already told the press it's "Phoenix, which is also an investor" — so if the buyer finds that after the AE presented it as independent proof, a weak reference becomes a trust problem.
 
-**"The AI Operating System for Regulated Industries."** This is Notch's strongest argument against buying point solutions — and at this account, it's an argument against buying Notch. Hanover's CEO has publicly committed to building reusable capabilities that reduce complexity. Leading with "operating system" hands them their own rebuttal and sends the AE to the innovation team instead of someone in claims. Save it for call three.
+**"The AI Operating System for Regulated Industries"** — Notch's strongest argument against point solutions, and at this account an argument *against* Notch. Hanover's CEO has publicly committed to reusable capabilities that reduce complexity. Leading with "operating system" hands them their own rebuttal. Save it for call three.
 
 ---
 
 ## Part 3 — The asset
 
-### What I'd build
+**"The Ten-Day Clock" — a one-page, two-sided working sheet.** Side A gets filled in during the call. Side B is the AE's notes.
 
-**"The Ten-Day Clock" — a one-page, two-sided first-call working page.** Side A is buyer-facing and gets filled in *during* the call. Side B is the AE's operating instructions.
+The AE asked what to say and what to bring, normally two artifacts. One object does both here, because the page *is* the sequence — he works down it instead of memorizing it.
 
-The AE asked two questions — what do I say, and what do I bring — and those are normally two separate artifacts. Here one object does both, because the page *is* the sequence. He works down it instead of memorizing it.
+The real reason for this format: it's the only one that survives "we already built this." A one-pager, a talk track and a battlecard all describe a capability, and the moment the AE describes document reading, Hanover's COO has already answered him. A worksheet doesn't describe a capability — it audits a process. It also needs no reference customer, which matters because Notch doesn't have one here.
 
-But the real reason for this format is that it's the only one that survives "we already built this." A one-pager, a talk track, and a battlecard are all ways of describing a capability, and the moment the AE describes document ingestion, Lavey's "what used to take hours now takes minutes" is already the rebuttal. A worksheet doesn't describe a capability. It audits a process, and you can't rebut an audit of your own workflow with a slide about your roadmap.
-
-It also turns Notch's biggest weakness into an asset. A worksheet needs no reference customer, because its persuasive force comes from Hanover's own published intake architecture and from the blanks the buyer can't fill. The proof is his silence, not our logo wall.
-
-**I rejected the battlecard.** It fights comparisons this buyer hasn't made yet, it tells him what to go ask the other two vendors, and the competitor it most needs to beat — the internal build — can't be attacked on a card without insulting the person across the table.
-
----
+**I rejected the battlecard.** It fights comparisons this buyer hasn't made yet, and the competitor it most needs to beat — the internal build — can't be attacked on a card without insulting the person across the table.
 
 ### Side A — buyer-facing
 
-**The frame.**
+**The frame.** *A demand letter with a ten-day deadline arrives at Hanover through one of at least six channels, one of which is a fax line shared by ten different claim queues. Everything after that is a race nobody is timing.*
 
-*A time-limited demand with a ten-day response window arrives at The Hanover through at least six channels, one of which is a fax line shared by ten claim queues. Everything that happens after that is a race nobody is currently timing.*
+**What changed on the other side.** Legal-tech firms have raised roughly $640M to produce bigger, better-built demand packages — EvenUp alone processes 10,000 cases a week. The cost of *producing* one has gone to nearly zero. The cost of *reading* one has not.
 
-**What changed on the other side of the table.**
+**Fill this in with me.**
 
-*(Deliberately about the market, not about them. That's what makes it safe to say to a stranger in the first ten minutes.)*
-
-EvenUp has raised roughly $385M at a $2B+ valuation and processes 10,000 cases weekly across 2,000+ plaintiff firms. Their own headline metric is "+69% Likelihood of Hitting Policy Limit." Add Supio ($91M) and Eve ($164M, 1,400+ firms).
-
-That's roughly $640M of venture capital deployed specifically to increase the volume, polish, and page-density of what lands in your adjusters' queues. The cost of *producing* a well-built demand package has gone to nearly zero. The cost of *reading* one has not.
-
-**The path a demand takes today — fill this in with me.**
-
-1. Arrival channel mix — portal / `firstreport@hanover.com` / fax 800-399-4734 / fax 508-926-5660 ("non-first reports," shared across PIP/MedPay, BI, GL, property, WC, subrogation, marine, appraisal, APD, total loss) / agent via TAP / mail → ____%
-2. Hours from arrival to association with the correct claim file → ____
+1. How demands arrive — portal / email / fax / agent / mail → ____%
+2. Hours from arrival to reaching the right claim file → ____
 3. Who reads page 1 first → ____
-4. How a ten-day deadline buried on page 84 of a 200-page packet surfaces today → ____
-5. Time-limited demands received per month, against 325,000 claims a year → ____
+4. How a ten-day deadline on page 84 of a 200-page packet surfaces today → ____
+5. Time-limited demands per month, against 325,000 claims a year → ____
 6. How you'd know today if one was missed → ____
 
-*Every channel above comes from Hanover's own agent-facing Claim Leadership Contacts sheets (updated 1/2026) and published claim guides — including the A&E instruction to email "ALL SUIT PAPERS, DEMAND LETTERS OR OTHER CLAIM DOCUMENTS" to `msuarez@hanover.com`, an individual employee's mailbox.*
+*Every channel above comes from Hanover's own published claim guides — including one that directs suit papers and demand letters to an individual employee's mailbox.*
 
-**Three questions worth asking all three vendors, and your own team.**
+**Three questions worth asking all three vendors.**
 
-1. Not "what's your accuracy," but **"what's your recall on the documents that carry a deadline, measured on our files against our adjusters?"** Precision is a cost story. Recall is the liability story. They are not the same number.
-2. **"What happens to the documents you're not confident about — where do they queue, and who ends up holding them?"**
-3. **"What evidence do you produce, per document, of date received and date actioned?"** (NAIC Model 902 §4. And in May 2026 the California DOI cited State Farm for 398 violations across 114 of 220 sampled files, every one of them timeliness.)
+1. Not "what's your accuracy," but **"what's your recall on documents that carry a deadline, measured on our files?"** Precision is a cost story. Recall is the liability story.
+2. **"What happens to the documents you're not confident about — who ends up holding them?"**
+3. **"What can you show, per document, of when it arrived and when someone acted?"**
 
-**The ask.** Not a demo. A 90-day shadow run on closed files: Notch scores them, nobody acts on the output, and we compare surface-time against what actually happened. Under NAIC Model Bulletin §3.4, "measuring performance against expert review" is validation they need for their AIS program regardless of what they buy.
+**The ask.** Not a demo. A 90-day shadow run on closed files, measured against what actually happened.
 
-### Side B — AE operating notes
+### Side B — AE notes
 
-**Open with, roughly verbatim:**
+**Open with:** *"Before I tell you anything about us — I read your Q1 call. Your COO said you've got agents summarizing 200-page claims files and what took hours now takes minutes. So I don't think you have a document-reading problem. I think you might have a different one, and I'd like ten minutes to find out if I'm wrong."*
 
-*"Before I tell you anything about us — I read your Q1 call. Dick Lavey said you've got agents summarizing 200-page claims files and what took hours now takes minutes. So I don't think you have a document-reading problem. I think you might have a different one, and I'd like ten minutes to find out if I'm wrong."*
+**Don't say:** autonomous resolution · CSAT/NPS · "AI Operating System" · "purpose-built for insurance" · 99% accuracy · Phoenix · any competitor's name.
 
-**Do not say:** autonomous resolution · repeat callers · CSAT/NPS · 20M interactions · "AI Operating System" · "purpose-built for insurance" · 99% accuracy · Phoenix (unless asked, and then disclose the investment first) · any competitor's name.
+**Three landmines:**
 
-**Three landmines, with the honest answer to each:**
+*"We already built this. Why wouldn't we just extend it?"*
+→ "You probably should, for summarizing. My question is narrower: was it tuned to rank by opportunity or by consequence? Those weight the same document very differently." Don't fight this. Scope around it.
 
-*"We already have an enterprise ingestion foundation. Why wouldn't we just extend it?"*
-→ "You probably should, for summarization. My question is narrower: was it tuned to rank by opportunity or by consequence? Because those two weight the same document very differently." Don't fight this objection. Scope around it.
+*"Who else in insurance runs this in production? Name one."*
+→ "In US claims, I can't name one. There's a major carrier doing this on our platform I can describe but not name. That's the honest answer, and it's why I'm proposing you measure us on your own files." This is the weakest moment on the call. Not flinching is the only thing that survives it.
 
-*"Who else in P&C runs this in production? Name one."*
-→ "In claims, in the US, I can't name one. There's a major US carrier doing time-demand triage on our platform that I can describe but not name. That's the honest answer, and it's why I'm proposing you measure us on your own closed files rather than take a reference on faith."
-This is Notch's weakest moment on the call. The only thing that survives it is not flinching.
+*"Roots has a Guidewire-validated accelerator. Do you?"*
+→ "Not today." Then move to the shadow run.
 
-*"Roots has a Guidewire-validated ClaimCenter accelerator. Do you?"*
-→ "Not today." Then move straight to the shadow run.
-
-**This call succeeded if** you leave with their number for line 5, the name of whoever owns intake, and a date for the shadow-run scoping session. Nothing else counts.
+**This call succeeded if** you leave with their number for line 5, the name of whoever owns intake, and a date for the shadow-run scoping session.
 
 ---
 
 ## Wrap-up
 
-### If I had a week instead of two hours
+### If I had a week
 
-**1. Close the evidence gap that decides this deal.** Notch's demand-detection capability has no product page, no case study, no metric, and one anonymous sentence repeated across four blog posts. Meanwhile CLARA shipped a productized version in July 2026 and CCC's Medhub targets the same workflow. I'd spend day one with the team behind that unnamed US carrier deployment, getting a recall number, a document mix, and permission for an anonymized proof point. Without it, this frame wins a first call and loses a bake-off — and I'd rather say that now than discover it at the reference check.
-
-**2. Reconcile the contradictions before a buyer finds them.** The Platform video shows "Coverage decision, reserves and fraud check → Approve, deny, or escalate" on screen, which a claims VP will read directly against "agents do not make adjudication or legal decisions." Deployment time is quoted three different ways; interaction counts two ways. These are cheap to fix and expensive to get caught on.
-
-**3. Build the claims-side story that doesn't exist yet.** The public document-ingestion page is written for underwriting — the example workflow ends at "underwriter receives structured file" and the headline metric is conversion rate. Same engine, wrong buyer. That's a page, not a repositioning.
-
-**4. Decide the unit of proof, then instrument it.** "Deadlines surfaced before X hours remaining" is a metric Notch could own and nobody currently publishes. Define it, get one customer to validate it, put it on the site.
-
-**5. Guidewire Marketplace validation.** For a ClaimCenter shop of nineteen years, this is a channel, not a badge. It's also the specific thing Roots has and Notch doesn't.
-
-**6. Then the durable assets:** a discovery guide, the shadow-run playbook as a repeatable motion, and a competitive brief that treats the internal build as the primary competitor.
+1. **Close the evidence gap.** Notch's deadline-detection capability has no product page, no case study, and no metric — one anonymous sentence repeated across four blog posts. Meanwhile CLARA shipped a version of it in July 2026. Without proof, this frame wins a first call and loses a bake-off. I'd rather say that now than find out at the reference check.
+2. **Fix the contradictions before a buyer finds them.** A product video shows the system making coverage decisions, which reads directly against "agents do not make adjudication or legal decisions." Deployment time is quoted three different ways. Cheap to fix, expensive to be caught on.
+3. **Write the claims-side story.** The public document page is written for underwriting — the example workflow ends at "underwriter receives structured file." Same engine, wrong buyer. That's a page, not a repositioning.
 
 ### How I used AI
 
-Heavily, and it's most of the reason this fits in the time box.
+Heavily, and it's most of why this fits the time box. I used Claude to run about a dozen research agents in parallel across Notch's site, competitor copy, Hanover's filings and earnings calls, and regulatory sources — with a standing instruction to quote verbatim, cite a source, and mark anything unverified rather than fill the gap.
 
-I used Claude to run a parallel research fleet — about a dozen agents across Notch's live site, competitor copy, Hanover's 10-K, proxy, investor deck and four earnings-call transcripts, NAIC and state DOI primary sources, and case law. Standing instruction to every agent: quote verbatim, cite a URL, and mark anything unverified rather than fill the gap.
+I then had it argue against my own draft in the voice of a skeptical claims VP. That's what killed my first angle — a cost-per-touch efficiency story — and surfaced the argument that replaced it.
 
-I then ran an adversarial pass in the voice of a skeptical claims VP against my own draft. That's what killed my first wedge — a cost-per-touch efficiency story — and surfaced the loss-ratio-versus-expense-ratio argument that replaced it.
+What I didn't delegate: the choice of angle, the decision to drop the call-centre metrics, and the judgment that Hanover's own team is the real competitor. The research surfaced the COO's quotes. Deciding they reframed the entire call was mine.
 
-What I didn't delegate: the choice of wedge, the decision to omit the contact-centre metrics, and the judgment that Hanover's internal build is the real competitor. The research surfaced the Lavey quotes. Deciding they reframed the entire call was mine.
+### What I couldn't verify
 
-### Where I ran out of road
-
-I couldn't access the two product videos, since Vimeo blocks automated access. So Part 2 is written from the fact sheet and public site only. If the Platform video does contradict the "no adjudication decisions" line the way the still frames suggest, message 2 needs rework.
-
-I didn't model the ROI case. I'd want Hanover's LAE-per-claim before putting a number in front of a CFO who has publicly declined to give forward expense guidance.
-
-And I haven't verified whether Notch can ingest a **fax** queue. That matters, because fax 508-926-5660 is demonstrably where Hanover's supplemental documents arrive, and the fact sheet only says "email and document packet intake." That's a question for the AE to ask internally before the call, not a claim to make on it.
+I couldn't access the two product videos, so Part 2 is written from the fact sheet and public site only. I didn't model the ROI case — I'd want Hanover's cost-per-claim first. And I couldn't confirm whether Notch can ingest a **fax** queue, which matters, because fax is demonstrably where Hanover's supplemental documents arrive and the fact sheet only mentions email and document packets. That's a question for the AE to ask internally before the call, not a claim to make on it.
