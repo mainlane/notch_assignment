@@ -8,11 +8,11 @@ Product marketing take-home, prepared for Jack Mackey.
 
 ## The short version
 
-- Hanover has already built AI that reads and summarizes long claims documents. Their COO said so on the Q1 earnings call. The competitor here is their own roadmap.
-- So the pitch can't be "we read your documents." It has to be about the thing summarization doesn't fix: which document has a clock running on it.
-- That argument belongs in the loss line, not the expense line. Their expense ratio is bad for reasons claims mail can't fix. Their liability reserves are the pressure point.
-- The asset I'd build is a worksheet, not a one-pager, because a worksheet audits their process instead of describing our capability. You can't rebut an audit of your own workflow with a slide about your roadmap.
-- Notch's biggest gap at this account is evidence. I've flagged where I'd close it and what happens if we don't.
+- Hanover has already built AI that reads and summarizes long claims documents. Their COO said so on the earnings call. The competitor here is their own roadmap.
+- So the pitch can't be "we read your documents." It has to be the thing summarizing doesn't fix: knowing which document has a deadline attached, before it passes.
+- And don't sell it as saving money. Hanover's costs are high for reasons claims mail can't fix. Sell it as preventing expensive misses — their payouts on liability claims are climbing fast.
+- The asset is a worksheet, not a one-pager. A one-pager describes what we do, and they'll say they already do it. A worksheet asks about their process, and the blanks they can't fill are the pitch.
+- Notch's weak point here is proof. There's no public evidence it does the one thing this pitch rests on. I've said where I'd get it, and what happens if we can't.
 
 ---
 
@@ -20,13 +20,11 @@ Product marketing take-home, prepared for Jack Mackey.
 
 ### Hanover has already built a version of what we're selling
 
-This is the most important fact on the call, and it reframes everything else.
-
-On their Q1 2026 earnings call, COO and CEO-elect Dick Lavey described two systems already running. The first is what he called an "ingestion and triage agent" — software that receives incoming documents, sorts them, and pulls out the key information. The second is a set of agents that read long claims files and medical records and summarize them:
+On their Q1 2026 earnings call, COO and CEO-elect Dick Lavey described AI agents Hanover already runs that read long claims files and medical records:
 
 > "These documents can be 100 to 300 pages long. What used to take hours now takes minutes."
 
-CEO Jack Roche, on the same call, described this as an "enterprise ingestion foundation" already in use across underwriting, customer service, and claims. Their May 2026 investor deck lists "Document Summarization" and "AI-Enabled Triage" as done or in progress. They've also licensed a vendor, Foundation AI, to pull data out of unstructured documents.
+CEO Jack Roche called it a foundation already in use across underwriting, customer service, and claims. Their investor deck lists document summarization and AI triage as done or in progress.
 
 In short: they can already read a 200-page file and tell you what's in it.
 
@@ -34,9 +32,7 @@ So the competitor on this call isn't FurtherAI or Liberate. It's Hanover's own r
 
 ### One prep note on the title
 
-Hanover has no VP of Claims Operations. The work sits with two SVPs of Claims: Carmen Sharp, who owns claim intake and compliance, and Kiran Mallavarapu, who owns strategy, analytics, and vendor selection.
-
-Which one the contact reports to is worth knowing in the first five minutes. Mallavarapu was a legal executive at Liberty Mutual and sits on the advisory boards of two legal-document-automation companies, so he already knows this category well, and every soft claim will get priced accordingly.
+Hanover has no VP of Claims Operations. Two SVPs split the work: Carmen Sharp owns claim intake and compliance, Kiran Mallavarapu owns strategy and vendor selection. Worth establishing which one the contact reports to in the first five minutes — Mallavarapu sits on the boards of two legal-document-automation companies, so he already knows this category well.
 
 ---
 
