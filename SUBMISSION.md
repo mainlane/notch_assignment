@@ -26,8 +26,6 @@ Their CEO called it a foundation already used across underwriting, customer serv
 
 So Hanover can already read a 200-page file and tell you what's in it. If the AE opens with "we can read your documents," he's answering a question their COO has publicly said he solved.
 
-**One prep note.** Hanover has no VP of Claims Operations. Two SVPs split the work — one owns intake and compliance, the other owns strategy and vendor selection. Worth finding out which one the contact reports to, because the second sits on the boards of two legal-document-automation companies and already knows this category.
-
 ---
 
 ## Part 1 — Landscape
@@ -97,7 +95,7 @@ That's where one missed deadline becomes a very large number. And here's the cru
 
 **3. Prove it before you buy it.**
 
-*Say:* "Run it on 90 days of closed files. Nobody acts on the output. If it doesn't beat your current surface time, we've cost you nothing."
+*Say:* "Run it on 90 days of already-closed files. Nobody acts on what it finds. If it doesn't spot deadlines faster than your team does today, we've cost you nothing."
 
 *Proof point:* "4–6 weeks average to production for first workflow," full integration with their system of record (Guidewire), SOC 2 Type 2, ISO 27001, US-only data residency.
 
@@ -115,57 +113,57 @@ That's where one missed deadline becomes a very large number. And here's the cru
 
 ## Part 3 — The asset
 
-**"The Ten-Day Clock" — a one-page, two-sided working sheet.** Side A gets filled in during the call. Side B is the AE's notes.
+**"The Ten-Day Clock" — a one-page, two-sided working sheet.** Side A gets filled in during the call. Side B is the AE's own notes.
 
-The AE asked what to say and what to bring, normally two artifacts. One object does both here, because the page *is* the sequence — he works down it instead of memorizing it.
+The AE asked two things: what to say, and what to bring. Normally that's two documents. One sheet does both here, because the page *is* the running order — he works down it instead of memorizing it.
 
-The real reason for this format: it's the only one that survives "we already built this." A one-pager, a talk track and a battlecard all describe a capability, and the moment the AE describes document reading, Hanover's COO has already answered him. A worksheet doesn't describe a capability — it audits a process. It also needs no reference customer, which matters because Notch doesn't have one here.
+The real reason for this format is that it's the only one that survives "we already built this." A one-pager, a talk track and a battlecard all describe what we do — and the moment the AE describes reading documents, Hanover's COO has already answered him. A worksheet doesn't describe anything. It asks the buyer about his own process, and the questions he can't answer are the pitch. It also needs no reference customer, which matters because Notch doesn't have one here.
 
-**I rejected the battlecard.** It fights comparisons this buyer hasn't made yet, and the competitor it most needs to beat — the internal build — can't be attacked on a card without insulting the person across the table.
+**Why not a battlecard.** It fights comparisons this buyer hasn't made yet, and the competitor it most needs to beat is Hanover's own team — which you can't attack on a card without insulting the person across the table.
 
 ### Side A — buyer-facing
 
 **The frame.** *A demand letter with a ten-day deadline arrives at Hanover through one of at least six channels, one of which is a fax line shared by ten different claim queues. Everything after that is a race nobody is timing.*
 
-**What changed on the other side.** Legal-tech firms have raised roughly $640M to produce bigger, better-built demand packages — EvenUp alone processes 10,000 cases a week. The cost of *producing* one has gone to nearly zero. The cost of *reading* one has not.
+**What's changed on the other side.** Legal-tech firms have raised around $640M to build bigger, better demand packages faster — EvenUp alone runs 10,000 cases a week. Producing one now costs almost nothing. Reading one still costs the same.
 
 **Fill this in with me.**
 
 1. How demands arrive — portal / email / fax / agent / mail → ____%
 2. Hours from arrival to reaching the right claim file → ____
 3. Who reads page 1 first → ____
-4. How a ten-day deadline on page 84 of a 200-page packet surfaces today → ____
-5. Time-limited demands per month, against 325,000 claims a year → ____
+4. How a ten-day deadline on page 84 of a 200-page packet gets noticed today → ____
+5. Demand letters with deadlines per month, against 325,000 claims a year → ____
 6. How you'd know today if one was missed → ____
 
-*Every channel above comes from Hanover's own published claim guides — including one that directs suit papers and demand letters to an individual employee's mailbox.*
+*Every channel above comes from Hanover's own published claim guides — including one that sends suit papers and demand letters to a single employee's mailbox.*
 
 **Three questions worth asking all three vendors.**
 
-1. Not "what's your accuracy," but **"what's your recall on documents that carry a deadline, measured on our files?"** Precision is a cost story. Recall is the liability story.
-2. **"What happens to the documents you're not confident about — who ends up holding them?"**
-3. **"What can you show, per document, of when it arrived and when someone acted?"**
+1. Not "how accurate are you," but **"how many deadline documents do you miss, measured on our files?"** A missed one is the expensive failure. A false alarm costs someone five minutes.
+2. **"What happens to the documents you're not sure about — who ends up holding them?"**
+3. **"What can you show me, per document, of when it arrived and when someone acted on it?"**
 
-**The ask.** Not a demo. A 90-day shadow run on closed files, measured against what actually happened.
+**The ask.** Not a demo. Run it quietly on 90 days of already-closed files, where nobody acts on what it finds, and compare what it flags against what actually happened.
 
 ### Side B — AE notes
 
-**Open with:** *"Before I tell you anything about us — I read your Q1 call. Your COO said you've got agents summarizing 200-page claims files and what took hours now takes minutes. So I don't think you have a document-reading problem. I think you might have a different one, and I'd like ten minutes to find out if I'm wrong."*
+**Open with:** *"Before I tell you anything about us — I read your Q1 call. Your COO said you've got agents summarizing 200-page claims files, and what took hours now takes minutes. So I don't think you have a document-reading problem. I think you might have a different one, and I'd like ten minutes to find out if I'm wrong."*
 
 **Don't say:** autonomous resolution · CSAT/NPS · "AI Operating System" · "purpose-built for insurance" · 99% accuracy · Phoenix · any competitor's name.
 
-**Three landmines:**
+**Three landmines.**
 
 *"We already built this. Why wouldn't we just extend it?"*
-→ "You probably should, for summarizing. My question is narrower: was it tuned to rank by opportunity or by consequence? Those weight the same document very differently." Don't fight this. Scope around it.
+→ "You probably should, for summarizing. My question is narrower: was it built to rank by opportunity or by consequence? Those two sort the same document very differently." Don't argue with this one. Work around it.
 
 *"Who else in insurance runs this in production? Name one."*
-→ "In US claims, I can't name one. There's a major carrier doing this on our platform I can describe but not name. That's the honest answer, and it's why I'm proposing you measure us on your own files." This is the weakest moment on the call. Not flinching is the only thing that survives it.
+→ "In US claims, I can't name one. There's a major carrier doing this on our platform that I can describe but not name. That's the honest answer, and it's why I'm asking you to measure us on your own files instead." This is the weakest moment on the call. Not flinching is the only thing that gets you through it.
 
-*"Roots has a Guidewire-validated accelerator. Do you?"*
-→ "Not today." Then move to the shadow run.
+*"Roots is already in Guidewire's app store. Are you?"*
+→ "Not today." Then go straight back to the trial.
 
-**This call succeeded if** you leave with their number for line 5, the name of whoever owns intake, and a date for the shadow-run scoping session.
+**This call worked if** you leave with their number for line 5, the name of whoever owns intake, and a date to scope the trial.
 
 ---
 
@@ -173,18 +171,24 @@ The real reason for this format: it's the only one that survives "we already bui
 
 ### If I had a week
 
-1. **Close the evidence gap.** Notch's deadline-detection capability has no product page, no case study, and no metric — one anonymous sentence repeated across four blog posts. Meanwhile CLARA shipped a version of it in July 2026. Without proof, this frame wins a first call and loses a bake-off. I'd rather say that now than find out at the reference check.
-2. **Fix the contradictions before a buyer finds them.** A product video shows the system making coverage decisions, which reads directly against "agents do not make adjudication or legal decisions." Deployment time is quoted three different ways. Cheap to fix, expensive to be caught on.
-3. **Write the claims-side story.** The public document page is written for underwriting — the example workflow ends at "underwriter receives structured file." Same engine, wrong buyer. That's a page, not a repositioning.
+1. **Close the evidence gap.** This whole pitch rests on Notch spotting deadlines, and there's no public proof it does — no product page, no case study, no number, just one anonymous sentence repeated across four blog posts. CLARA shipped a version of it in July. I'd spend day one getting a real number out of whoever ran that unnamed carrier deployment. Without it, this angle wins a first call and loses the bake-off, and I'd rather say so now than find out at the reference check.
+2. **Fix the contradictions before a buyer finds them.** A product video shows the system making coverage decisions, which sits badly against "agents do not make adjudication or legal decisions" on the fact sheet. Deployment time is quoted three different ways across the site. Both cheap to fix, both expensive to get caught on.
+3. **Write the claims version of the product story.** The public document page is written for underwriting — its example workflow ends with "underwriter receives structured file." Same product, wrong reader. That's a page, not a repositioning.
 
 ### How I used AI
 
-Heavily, and it's most of why this fits the time box. I used Claude to run about a dozen research agents in parallel across Notch's site, competitor copy, Hanover's filings and earnings calls, and regulatory sources — with a standing instruction to quote verbatim, cite a source, and mark anything unverified rather than fill the gap.
+Heavily, and it's most of why this fits in the time box.
 
-I then had it argue against my own draft in the voice of a skeptical claims VP. That's what killed my first angle — a cost-per-touch efficiency story — and surfaced the argument that replaced it.
+I used Claude to run about a dozen research agents at once — across Notch's site, competitor marketing, Hanover's filings and earnings calls, and regulatory sources — with one standing rule: quote exactly, cite a source, and flag anything you can't verify rather than fill the gap.
 
-What I didn't delegate: the choice of angle, the decision to drop the call-centre metrics, and the judgment that Hanover's own team is the real competitor. The research surfaced the COO's quotes. Deciding they reframed the entire call was mine.
+Then I had it argue against my own draft as a skeptical claims VP. That killed my first angle, which was a cost-per-touch efficiency story, and pushed me to the one that replaced it.
+
+What I didn't hand over: the choice of angle, the decision to drop Notch's headline numbers, and the call that Hanover's own team is the real competitor. The research turned up the COO's quotes. Deciding they changed the whole pitch was mine.
 
 ### What I couldn't verify
 
-I couldn't access the two product videos, so Part 2 is written from the fact sheet and public site only. I didn't model the ROI case — I'd want Hanover's cost-per-claim first. And I couldn't confirm whether Notch can ingest a **fax** queue, which matters, because fax is demonstrably where Hanover's supplemental documents arrive and the fact sheet only mentions email and document packets. That's a question for the AE to ask internally before the call, not a claim to make on it.
+I couldn't open the two product videos, so Part 2 is built from the fact sheet and the public site only.
+
+I didn't build an ROI case. I'd want Hanover's cost per claim first, and I didn't have it.
+
+And I couldn't confirm whether Notch can take in a **fax** queue. That matters, because fax is demonstrably where Hanover's follow-up documents land, and the fact sheet only mentions email and document packets. That's a question for the AE to ask internally before the call, not something to claim on it.
