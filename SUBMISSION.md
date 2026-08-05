@@ -51,9 +51,7 @@ The brief names two. Three others matter more.
 | **CCC** | Already reads demand packages. Hanover almost certainly pays them today | High |
 | **Hanover's own team** | Already built it | Highest |
 
-The two named in the brief aren't really competing for this work. FurtherAI sells to the people who write policies, not the people who handle claims — a different buyer with a different budget. Liberate does phone and text conversations. Both compete for the same executive's attention without competing for the same job.
-
-The ones to worry about are the ones that never show up as a bid. Roots is already listed in Guidewire's app store, which is where a carrier that has run Guidewire since 2007 goes looking for vendors. CCC almost certainly has a contract already — roughly 80% of Hanover's auto damage claims settle through their appraisal system — so adding CCC's demand-package product is a purchase order, not a procurement process. And Hanover's own team can simply extend what they've built.
+The two named in the brief aren't really competing for this work. The real threats never show up as a bid: Roots is already in the app store Hanover shops from, CCC almost certainly has a contract (about 80% of Hanover's auto damage claims run through their system), and Hanover's own team can just extend what they built.
 
 ### Claims that have become wallpaper
 
