@@ -80,16 +80,28 @@ That's where one missed deadline becomes a very large number. And here's the cru
 ### Three core messages
 
 **1. Sort by deadline, not by arrival.**
-*"Your queue is sorted by when things arrived, not by what they cost you."*
-Notch's fact sheet is the only one listing "time-sensitive demand detection, deadline prioritization." Some states give an insurer as little as 30 days to answer a settlement demand. In *Harvey v. GEICO*, a $100,000 policy ended in a $9.2M judgment — even though the insurer paid the full limit two days after the accident — because of one mishandled request in the file.
+
+*Say:* "Your queue is sorted by when things arrived, not by what they cost you."
+
+*Proof point:* "time-sensitive demand detection, deadline prioritization" — the one line on the fact sheet no competitor's public copy claims.
+
+*Why it lands:* some states give an insurer as little as 30 days to answer a settlement demand. In *Harvey v. GEICO*, a $100,000 policy ended in a $9.2M judgment — even though the insurer paid the full limit two days after the accident — because of one mishandled request in the file.
 
 **2. It works inside your rules.**
-*"It runs your procedures. It doesn't have opinions about coverage."*
-Regulators judge insurance AI partly on how involved humans stay in the final decision, so a narrow tool reduces Hanover's compliance burden rather than adding to it. This opens the gate; it doesn't win the deal. Save it for the back half.
+
+*Say:* "It runs your procedures. It doesn't have opinions about coverage."
+
+*Proof point:* "Agents do not make adjudication or legal decisions… deterministic validation layers, configurable guardrails based on the customer's SOPs, and full traceability."
+
+*Why it lands:* regulators judge insurance AI partly on how involved humans stay in the final decision, so a narrow tool reduces Hanover's compliance burden rather than adding to it. This opens the gate; it doesn't win the deal. Save it for the back half.
 
 **3. Prove it before you buy it.**
-*"Run it on 90 days of closed files. Nobody acts on the output. If it doesn't beat your current surface time, we've cost you nothing."*
-Regulators accept measuring AI against expert review as valid testing, so the pilot produces documentation Hanover needs whether or not they buy. This is the message I'd fight hardest to keep.
+
+*Say:* "Run it on 90 days of closed files. Nobody acts on the output. If it doesn't beat your current surface time, we've cost you nothing."
+
+*Proof point:* "4–6 weeks average to production for first workflow," full integration with their system of record (Guidewire), SOC 2 Type 2, ISO 27001, US-only data residency.
+
+*Why it lands:* regulators accept measuring AI against expert review as valid testing, so the pilot produces documentation Hanover needs whether or not they buy. This is the message I'd fight hardest to keep.
 
 ### Three things I deliberately left out
 
