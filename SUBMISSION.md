@@ -8,7 +8,7 @@ Product marketing take-home, prepared for Jack Mackey.
 
 ## The short version
 
-- Hanover has already built document ingestion and triage, and their COO said so on the Q1 earnings call. The competitor on this call is their own roadmap.
+- Hanover has already built AI that reads and summarizes long claims documents. Their COO said so on the Q1 earnings call. The competitor here is their own roadmap.
 - So the pitch can't be "we read your documents." It has to be about the thing summarization doesn't fix: which document has a clock running on it.
 - That argument belongs in the loss line, not the expense line. Their expense ratio is bad for reasons claims mail can't fix. Their liability reserves are the pressure point.
 - The asset I'd build is a worksheet, not a one-pager, because a worksheet audits their process instead of describing our capability. You can't rebut an audit of your own workflow with a slide about your roadmap.
@@ -16,83 +16,63 @@ Product marketing take-home, prepared for Jack Mackey.
 
 ---
 
-## Before Part 1: two things I checked
+## Before Part 1: what changes the pitch
 
-Both of these change the work, so I want them stated up front rather than buried.
+### Hanover has already built a version of what we're selling
 
-### There is no VP of Claims Operations at Hanover
+This is the most important fact on the call, and it reframes everything else.
 
-The brief names one. The org chart doesn't have one. Two people own this workload:
+On their Q1 2026 earnings call, COO and CEO-elect Dick Lavey described two systems already running. The first is what he called an "ingestion and triage agent" — software that receives incoming documents, sorts them, and pulls out the key information. The second is a set of agents that read long claims files and medical records and summarize them:
 
-**Carmen Sharp, SVP Claims.** Her remit covers "new claim intake, claims administrative support, compliance and QA for all lines."
+> "These documents can be 100 to 300 pages long. What used to take hours now takes minutes."
 
-**Kiran Mallavarapu, SVP Claims.** Strategy, analytics, vendor management, SIU. Formerly EVP Legal at Liberty Mutual. He also sits on the advisory boards of LegalMation and Neota, both legal-document-automation companies.
+CEO Jack Roche, on the same call, described this as an "enterprise ingestion foundation" already in use across underwriting, customer service, and claims. Their May 2026 investor deck lists "Document Summarization" and "AI-Enabled Triage" as done or in progress. They've also licensed a vendor, Foundation AI, to pull data out of unstructured documents.
 
-I've written to the role as briefed. But the AE should establish in his first five minutes which of these two his contact reports into. If it's Mallavarapu, he is talking to someone who evaluates document AI recreationally, and every soft claim will get priced accordingly.
+In short: they can already read a 200-page file and tell you what's in it.
 
-### Hanover already built this
+So the competitor on this call isn't FurtherAI or Liberate. It's Hanover's own roadmap. If the AE opens with "we can read your documents," he's answering a question their COO has already told investors he solved.
 
-This is the single most important fact on the call, and it reframes everything.
+### One prep note on the title
 
-Dick Lavey, their COO and CEO-elect, on the Q1 2026 earnings call:
+Hanover has no VP of Claims Operations. The work sits with two SVPs of Claims: Carmen Sharp, who owns claim intake and compliance, and Kiran Mallavarapu, who owns strategy, analytics, and vendor selection.
 
-> "this ingestion and triage agent, that will help us receive, codify, and synthesize submissions"
-
-> "we have agents that are built to help us synthesize really complex contracts, medical records, claims files… These documents can be 100 to 300 pages long. What used to take hours now takes minutes."
-
-CEO Jack Roche, on the same call, described an "enterprise ingestion foundation, now used across many underwriting, customer service, and claims operations," and said Hanover is "intentionally building reusable AI capabilities… to reduce complexity."
-
-Their May 2026 investor deck lists "Document Summarization" and "AI-Enabled Triage" as executed or in progress (p.21). They've licensed Foundation AI for unstructured document extraction. ClaimCenter has been in production since 2007.
-
-So the real competitor here isn't FurtherAI or Liberate. It's Hanover's own roadmap. Any pitch that opens with "we can read your documents" is answering a question their COO has already told investors he solved.
+Which one the contact reports to is worth knowing in the first five minutes. Mallavarapu was a legal executive at Liberty Mutual and sits on the advisory boards of two legal-document-automation companies, so he already knows this category well, and every soft claim will get priced accordingly.
 
 ---
 
-## Part 1 — Landscape scan
+## Part 1 — Landscape
 
-### Who's actually in the room
+### The vendors
 
-I looked at the two vendors named in the brief, plus three more I think matter more.
+The brief names two. Three others matter more.
 
-| Vendor | What they actually sell | Threat on this call |
+| Vendor | What they actually do | Threat |
 |---|---|---|
-| **FurtherAI** | Submission processing. $25M Series A (a16z, Oct 2025) | Low |
-| **Liberate** | Voice/SMS/email FNOL capture. $50M Series B (Battery, Oct 2025) | Positional |
-| **Roots Automation (Bevaya)** | Guidewire-validated ClaimCenter document indexing | High |
-| **Indico Data** | Claims and underwriting ingestion. Guidewire is an investor | Medium |
-| **CCC Medhub / internal build** | Demand-package evaluation, and Hanover's own team | Highest |
+| **FurtherAI** | Reads applications for the teams that write policies | Low |
+| **Liberate** | Handles claim calls and texts by voice and chat, not documents | Low |
+| **Roots (Bevaya)** | Sorts and files claim documents. Already in Guidewire's app store | High |
+| **Indico Data** | Same job as Roots. Guidewire is an investor | Medium |
+| **CCC** | Already reads demand packages. Hanover almost certainly pays them today | High |
+| **Hanover's own team** | Already built it | Highest |
 
-A few notes on why I've scored them that way.
+The two named in the brief aren't really competing for this work. FurtherAI sells to the people who write policies, not the people who handle claims — a different buyer with a different budget. Liberate does phone and text conversations. Both compete for the same executive's attention without competing for the same job.
 
-**FurtherAI lists claims but sells submissions.** Every named logo on their site is an MGA, broker, or program manager — Leavitt Group, McGowan Excess Casualty, Euclid, Accelerant, Upland, RMA, Novacore. Not one carrier claims department.
+The ones to worry about are the ones that never show up as a bid. Roots is already listed in Guidewire's app store, which is where a carrier that has run Guidewire since 2007 goes looking for vendors. CCC almost certainly has a contract already — roughly 80% of Hanover's auto damage claims settle through their appraisal system — so adding CCC's demand-package product is a purchase order, not a procurement process. And Hanover's own team can simply extend what they've built.
 
-**Liberate is a real threat, just not a direct one.** Voice and SMS FNOL capture is conversational, not inbound document triage, so they compete for the same budget line and the same executive sponsor without competing for the same work. Worth knowing: Marcus Ryu, Guidewire's co-founder, sits on their board, which buys meetings Notch can't get.
+### Claims that have become wallpaper
 
-**Roots is the one I'd actually worry about.** Their Document Indexing Accelerator went live on the Guidewire ClaimCenter Marketplace on 7 January 2026, promising to "classify more than 70 document types with 98%+ accuracy and extract data directly into ClaimCenter." For a shop that's run ClaimCenter for nineteen years, the Marketplace *is* the discovery channel. If there's a third vendor on this buyer's list, it's probably this one.
+- **"Purpose-built for insurance."** Liberate, FurtherAI, Roots and Notch all say a version of it on their homepages. Nobody running a 1,400-person claims department is shopping for that.
+- **One big percentage with nothing behind it.** Liberate publishes both 80% and 88% for the same metric on two different pages. FurtherAI's "90% of claims automated" turns out, in its own body copy, to mean 90% of *intake*. This buyer knows that 90% of the easiest 10% is 9%.
+- **"99% accuracy."** Always measured on the vendor's own test files. Texas regulators put the risk on the carrier anyway: they are "responsible for the accuracy of the data used in… claims handling – even if the data is provided by a third party." Only accuracy on *their* documents counts.
+- **"Full audit trail."** Said by everyone, defined by no one. What regulators actually ask for is per-document proof of the date received, processed, and mailed. Nobody offers that specifically.
+- **"Deployed in weeks."** Notch's own site gives three different numbers — 4–6 weeks, 3–6 weeks, and "as little as 7 weeks." Anyone who has installed software at a carrier knows the delay is the security review, not the build.
 
-**And the two that can kill the deal without ever showing up as competitors** are Hanover's internal build and CCC's Medhub for Casualty, which is purpose-built for "workflows supporting the evaluation of demand packages." Roughly 80% of Hanover's auto physical damage settles through virtual appraisal, so CCC is almost certainly already under contract. That makes "just add Medhub to the existing agreement" a procurement-free path to no.
+### Open ground a challenger could own
 
-### What every vendor says, so none of it lands
-
-**"Purpose-built for insurance."** Liberate says "insurance-native AI agents." FurtherAI says "insurance in its DNA." Notch says "AI Built for Regulated Industries." Nobody running a 1,400-person claims org is shopping for domain understanding.
-
-**One big percentage, no denominator.** Liberate publishes both 80% and 88% for the same metric on two different pages. FurtherAI headlines "90% of claims automated" while the body of that same page says ">90% of *intake* runs automatically." This buyer knows that 90% of the easiest decile is 9%.
-
-**"99% accuracy."** Universal, and always measured on the vendor's own corpus. Texas Bulletin B-0036-20 is why it's worthless: carriers are "responsible for the accuracy of the data used in… claims handling – even if the data is provided by a third party." The carrier eats your error. Only accuracy on *their* documents counts.
-
-**"Full audit trail."** Everyone says it, nobody defines it. The concrete version, which nobody offers, is what NAIC Model 902 §4 actually requires: each document noted "as to date received, date processed or date mailed."
-
-**"Deployed in weeks."** Notch's own site says 4–6 weeks in one place, 3–6 in another, and "as little as 7 weeks" in a third. Anyone who's lived through a Guidewire program knows the binding constraint is third-party risk review, not vendor build time.
-
-### Where a challenger could own ground
-
-**The clock, not the content.** Every vendor's atomic unit is the document: classify it, extract it. Nobody has claimed the *obligation* — which of these has a statutory clock running, and how many hours are left. Only two players are anywhere near this (CLARA's July 2026 DocIntel Pro, and CCC's Medhub).
-
-**Selectivity over comprehensiveness.** Owl sells "it reads what no one has time to read." Wisedocs sells "1,500+ medical document types." Hyperscience sells "nearly 1.5 million pages." Everyone sells volume as a virtue. Nobody sells deliberately ignoring most of it — which matters here specifically, because Lavey has already publicly claimed the summarization win.
-
-**Arrival provenance.** Every vendor's story starts once the document is already sitting in a queue. Nobody sells proof of when it arrived and who touched it, in a form that survives a market conduct exam.
-
-**The exception queue.** Nobody publishes what happens to the documents the system won't touch, or admits that automating the easy ones concentrates everything hard onto your best adjusters.
+- **The deadline, not the document.** Every vendor sorts documents by what they *are*. Nobody sorts them by what's about to *expire*. Only two companies are anywhere near this.
+- **Reading less, not more.** Everyone advertises volume: "1,500+ document types," "nearly 1.5 million pages." Nobody offers to deliberately skip most of it — which is the only pitch that works on a buyer whose COO has already claimed the summarizing win.
+- **Proof of when it arrived.** Every vendor's story starts once the document is already in a queue. Nobody sells evidence of when it landed and who touched it, which is exactly what a regulator's audit asks for.
+- **The exception queue.** Nobody says what happens to the documents the system won't touch, or admits that automating the easy ones dumps everything hard onto your best adjusters.
 
 ---
 
