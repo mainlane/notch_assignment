@@ -138,9 +138,13 @@ What's growing is the expensive tail: money set aside for large liability lawsui
 2. **Fix the contradictions.** A product video shows the system making coverage decisions, against "agents do not make adjudication or legal decisions" on the fact sheet. Deployment time is quoted three different ways.
 3. **Write the claims version of the product story.** The public document page is written for underwriting — its example ends with "underwriter receives structured file." Same product, wrong reader.
 
-### How I used AI
+### How I used AI on this project
 
-Heavily, and it's most of why this fits the time box. I ran about a dozen Claude research agents at once across Notch's site, competitor marketing, and Hanover's filings and earnings calls, under one rule: quote exactly, cite a source, flag anything unverified. Then I had it argue against my own draft as a skeptical claims VP, which killed my first angle — a cost-per-touch efficiency story.
+Heavily, and it's most of why this fits the time box.
+
+1. **Research (Claude Chat)** — started in Claude Chat to research competitors and get a sense of the industry and customer landscape, reading competitor sites directly. Used that to put together a rough first draft of my thinking. *[link: research + first draft]*
+2. **Setup (GitHub + Claude Code)** — created a repo with the assignment and a README laying out how I wanted the project to go, then turned that README into a detailed prompt for Claude Code. *[link: project direction]*
+3. **Iteration** — sparred with Claude Code to stress-test the thinking from step 1, then ran a fleet of agents to execute and refine. One standing rule throughout: quote exactly, cite a source, flag anything unverified rather than fill the gap. That pass killed my first angle, a cost-per-touch efficiency story.
 
 What I didn't hand over: the choice of angle, dropping Notch's headline numbers, and the call that Hanover's own team is the real competitor.
 
