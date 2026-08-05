@@ -60,7 +60,7 @@ The ones to worry about are the ones that never show up as a bid. Roots is alrea
 - **"Purpose-built for insurance."** Liberate, FurtherAI, Roots and Notch all say a version of it on their homepages. Nobody running a 1,400-person claims department is shopping for that.
 - **One big percentage with nothing behind it.** Liberate publishes both 80% and 88% for the same metric on two different pages. FurtherAI headlines "90% of claims automated," then says in its own body copy that it means 90% of *intake* — the first step, not the claim.
 - **"99% accuracy."** Measured on documents the vendor picked, not yours. And when it's wrong, the carrier is the one who answers for it.
-- **"Deployed in weeks."** Notch's own site gives three different numbers — 4–6 weeks, 3–6 weeks, and "as little as 7 weeks." Anyone who has installed software at a carrier knows the delay is the security review, not the build.
+- **"Deployed in weeks."** Liberate says six weeks on one page, eight on another, 90 days in a third, and four months in a fourth. Anyone who has installed software at a carrier knows the delay is the security review, not the build.
 
 ### Open ground a challenger could own
 
