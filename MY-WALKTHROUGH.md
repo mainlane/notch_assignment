@@ -8,28 +8,42 @@ this is the spoken version.
 
 ---
 
+## THE ONE RULE FOR THE WHOLE CONVERSATION
+
+Every time I trail off and think *"I don't know where to go from here"* — it's
+because I stopped at the diagnosis and never delivered the turn.
+
+**Diagnosis is not a landing. Get to "so the pitch has to be this instead."**
+
+That's true for the intro, and it's true for every section below.
+
+---
+
 ## THE INTRO
 
 ### Beat 1 — who I am, and the rule
 
-> "So — I'm not from insurance. I've worked around it. I was at Parloa and we had
-> insurance customers, but that's phone-support world, not claims.
+> "Before we get started I just want to be upfront — I'm not from insurance. I've
+> worked around it, I'm at Parloa and we obviously have a lot of insurance
+> customers, but that's more on the customer service AI side of things. It's not
+> claims.
 >
-> So I set this up so I wouldn't have to fake it. One rule before I started:
-> everything in the final doc has to be something I can say out loud and defend.
-> If I couldn't verify it, I cut it or I flagged it."
+> So I set this up so I wouldn't have to fake it. Basically one rule: everything in
+> the doc has to be something I can say out loud and defend. If I couldn't verify
+> it, I cut it or I flagged it."
+
+⚠️ **Don't drop the rule.** "I'm not from insurance" on its own is an apology. The
+rule is what turns it into a method.
 
 ### Beat 2 — what I thought the answer was
 
-> "I also wrote down what I *thought* the answer was before I did any research —
-> I put it in the project README on purpose, so I'd notice if it turned out to be
-> wrong.
+> "And before I did any research I wrote down what I thought the answer was going to
+> be. I put it in the README on purpose, because I wanted an initial hypothesis I
+> could check myself against. What I wrote was — this is an efficiency story. Cost
+> per touch, hours saved. Basically, what does it cost every time a person has to
+> handle a piece of paperwork, and how do we get that number down?
 >
-> What I wrote was: this is an efficiency story. Cost per touch. Basically, what
-> does it cost us every time a person has to handle a piece of paperwork, and how
-> do we get that number down.
->
-> It turned out to be wrong."
+> That turned out to be wrong."
 
 ### Beat 3 — STOP
 
@@ -39,50 +53,58 @@ Don't fill the silence. They'll ask what it was.
 
 Three reasons, in this order. The third one turns into the pitch.
 
-> "First one's simple — it's the obvious answer. I went and read what every vendor
-> in this space actually publishes, and they're all already saying it. So the buyer
-> has stopped hearing it.
+> "A couple of things. One, it's the obvious answer. After I did the research, every
+> vendor in this space is already saying it — so the buyer isn't going to hear that
+> as a differentiator.
 >
-> Second, their costs are high for a reason. Thirty-three offices across
-> twenty-three states, to stay close to the agents who sell their policies. That's
-> on purpose, it's not waste. Offering to fix it says you didn't understand the
-> business.
+> Two, their costs are high for a reason. They've got thirty-three offices across
+> twenty-three states, and that's so they stay close to the agents who sell their
+> policies. That's on purpose, it's not waste. So offering to fix it kind of says
+> you didn't understand the business.
 >
-> But the real one is that cost per touch is a phone-support way of thinking. It
-> counts how *many* things you handle, not what they're *worth*. A lawyer's letter
-> with a ten-day deadline on it and a repair estimate from a body shop both count
-> as one thing. So if you build a system to drive that number down, you get
-> something that's really fast at not noticing which piece of paper is the
-> dangerous one.
+> But the real problem is that it's a phone support way of thinking. It counts how
+> many things you handle, not what they're worth. So a lawyer's letter with a ten
+> day deadline, and a repair estimate from a body shop — those both count as one
+> thing. Same weight. Which means if you build a system to get that number down,
+> what you actually end up with is something that's really fast at not noticing
+> which piece of paper is the dangerous one.
 >
-> Which is the actual problem. So my starting metric was the thing causing it."
+> And that's the actual problem. So the thing I started with was basically the thing
+> causing it."
+
+⚠️ **Land the payoff.** The lawyer's letter / repair estimate setup is only half of
+it. It has to arrive at *"fast at not noticing which piece of paper is the dangerous
+one."*
 
 ### Beat 5 — STOP again
 
 ### Beat 6 — the pivot
 
-This is the sentence the whole document hangs on.
+This is the landing. The intro isn't finished without it.
 
-> "Hanover already built AI that reads long claims documents. Their COO said so on
-> the Q1 earnings call — medical records, claims files, a hundred to three hundred
-> pages, what used to take hours now takes minutes.
+> "Because Hanover already built AI that reads long claims documents. Their COO said
+> it on the Q1 earnings call — medical records, claims files, a hundred to three
+> hundred pages, what used to take hours now takes minutes.
 >
-> So the pitch can't be 'we can read your documents.' They already do. It has to be
-> the part reading doesn't solve — which document has a deadline on it."
+> So the pitch can't be 'we can read your documents.' They already do that. It has
+> to be the part that reading doesn't solve — which is, which document has a
+> deadline on it."
 
 Then stop and let them pick where to go.
 
 ### Notes on delivery
 
-- **Two silences in ninety seconds** — after "it turned out to be wrong," and after
-  "the thing causing it." They're doing work. Every question they ask after that is
-  one I already have an answer to.
+- **Two silences in ninety seconds** — after "that turned out to be wrong," and
+  after "the thing causing it." They're doing work. Every question they ask after
+  that is one I already have an answer to.
 - **Don't lead with AI.** It's in the wrap-up of the doc and I have a good answer
   ready if they ask. Volunteering it in sentence two puts the conversation on
   authorship before I've shown any judgment.
 - **Parloa is not a credential.** It's where my wrong instinct came from. Framing it
   as "but I'm a little bit familiar with insurance" is the worst of both — it
   weakens the rule and invites "familiar how?"
+- **"Customer service AI side of things"** — keep that phrasing. Better than
+  "contact center," which is jargon.
 
 ---
 
