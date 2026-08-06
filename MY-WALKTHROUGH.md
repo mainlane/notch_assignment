@@ -972,4 +972,92 @@ lose the room.
 
 ---
 
-*Still to come: the wrap-up, and the rejected list.*
+## THE WRAP-UP
+
+### If I had a week — and why in this order
+
+> "They're ordered by what costs a deal soonest. One loses the bake-off. Two loses
+> trust while you're in the room. Three loses the follow-up."
+
+**1. Close the evidence gap.**
+
+> "The whole pitch rests on Notch spotting deadlines, and there's no public proof it
+> does — no product page, no case study, no number. CLARA shipped a version of this
+> in July. So without proof, this wins a first call and loses the bake-off."
+
+⚠️ **The proof does NOT come from Phoenix.** I spent all of Part 2 explaining why
+Phoenix can't carry proof — investor, Israeli, invites *"so you have no US
+references."* Don't hand it back. **The source is the unnamed US carrier deployment**
+buried on a comparison page. Get one real number out of that.
+
+**2. Fix the contradictions.**
+
+📖 Two of them, both Notch's own material fighting itself. The Platform video shows
+on screen *"coverage decision, reserves and fraud check → approve, deny, or
+escalate."* The fact sheet says *"agents do not make adjudication or legal
+decisions."* Opposite claims.
+
+> "We've got a video showing the system approving or denying claims, and a fact sheet
+> saying it never makes those decisions. Those can't both be true. And one of my three
+> messages depends on the second one, so a claims VP who watches that video kills my
+> message and probably thinks the AE was overselling.
+>
+> And we publish three different answers to 'how long does it take to go live.' Which
+> is exactly what I called out a competitor for in Part 1, so we should fix ours."
+
+**3. Write the claims version of the product story.**
+
+📖 Notch has a public document-ingestion page, but the example workflow on it has
+seven steps and ends at *"underwriter receives structured file."* The headline number
+is **conversion rate** — a new-business metric measuring how many quotes turn into
+policies. Meaningless to a claims VP.
+
+> "We have a document page and it's written for underwriting. The example workflow
+> literally ends with 'underwriter receives structured file,' and the headline number
+> is conversion rate, which is a new-business metric. Same product, wrong reader.
+>
+> Which matters because the AE is going to send that link after the call. And that
+> link undoes the meeting."
+
+### How I used AI
+
+*(The brief says they care about how I get leverage from AI — so frame it as
+leverage, not fandom.)*
+
+**Step 1 — research.** Claude Chat with Opus. Researched competitors, got a sense of
+the industry and the landscape, read competitor sites directly. Used that to put
+together a rough first draft of my thinking — going in with the efficiency
+hypothesis, which turned out to be wrong.
+
+**Step 2 — setup.** Created a GitHub repo with the assignment and a README laying out
+how I wanted the project to go, then turned that README into a long detailed prompt
+for Claude Code describing specifically what I wanted and what I was looking for.
+
+**Step 3 — iteration.** Sparred with Claude Code to stress-test the thinking from
+step 1, then ran a fleet of agents to execute and refine.
+
+**The standing rule, and why it's the important part:**
+
+📖 The failure mode with AI research is a fluent, plausible summary you can't trace
+back to anything. Paraphrase hides where a claim came from. So the rule forces a
+verbatim quote and a URL behind every claim, and an honest *"couldn't confirm"*
+instead of something that merely sounds right.
+
+> "The rule I kept throughout was: quote exactly, cite a source, and flag anything you
+> can't verify instead of filling the gap. Because the failure mode with AI research
+> is a really fluent summary you can't trace back to anything.
+>
+> And that rule is what killed my first angle. Not me being smart about it — once
+> every claim has to have a source attached, you end up reading the actual earnings
+> call, and the efficiency story doesn't survive that."
+
+**Then close with this — the most important sentence in the section, and the answer
+to "how much of this did AI write?" before they ask it:**
+
+> "What I didn't hand over was the choice of angle, the decision to drop Notch's own
+> headline numbers, and the call that Hanover's own team is the real competitor. The
+> research surfaced the COO's quotes. Deciding they changed the whole pitch was mine."
+
+---
+
+*Still to come: the rejected list.*
