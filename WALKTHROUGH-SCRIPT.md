@@ -55,7 +55,7 @@ That's the case for why this is a different problem, not a settings change on wh
 
 **The decision.** A two-sided working sheet, not a one-pager or a battlecard.
 
-**Why.** A one-pager, a talk track and a battlecard all do the same thing — describe what we do. And the second the AE describes reading documents, Hanover's COO has already answered him. A worksheet doesn't describe anything. It asks the buyer about his own process, and the questions he can't answer become the pitch. It also needs no reference customer, which matters because Notch doesn't have one here.
+**Why.** A one-pager, a talk track and a battlecard all do the same thing — describe what we do. And the second the AE describes reading documents, Hanover's COO has already answered him. A worksheet doesn't describe anything. It asks the buyer about his own process, and the questions he can't answer become the pitch. It also needs no reference customer, which matters because Notch has none it can name here.
 
 **Why not the battlecard specifically.** The competitor it most needs to beat is Hanover's own team. You can't attack that on a card without insulting the person sitting across from you.
 
