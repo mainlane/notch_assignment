@@ -419,6 +419,95 @@ claim in Part 1 and leaning on one in Part 2. Say the qualifier before they do:
 That answer is worth more than the criticism itself — it shows I applied the same
 test to my own side.
 
+### Open ground a challenger could own
+
+**Only the first one becomes the pitch.** The section's job is to show I looked at
+four and then *chose* — which is what they said they're grading.
+
+> "And then the second half is where I think there's open ground — four things
+> nobody in this category is claiming."
+
+**1. The deadline, not the document.**
+
+> "Every vendor sorts by what a document *is* — this is a medical record, this is an
+> invoice, this is a police report. Which is useful, but it tells you the category,
+> not the urgency. A medical record can be totally routine, or it can be the exhibit
+> in a demand package with a clock running on it. Same category, completely
+> different consequence.
+>
+> Nobody's sorting by which ones have a legal deadline on them. And that's the one I
+> built the whole pitch on."
+
+> ⚠️ **Be precise on two words.** It's not a "short timeline," it's a **legal**
+> clock — a statutory deadline where being late has legal consequence. And it
+> doesn't "cost more money," it **removes the cap**. Harvey: the $100K policy
+> stopped protecting them and it became $9.2M.
+
+**2. Reading less, not more.**
+
+> "Every vendor's pitch is a volume brag — we process twenty million documents, we
+> handle seventy document types. But volume is the buyer's problem, it's not his
+> goal. He doesn't want to read more, he wants to read the right thing.
+>
+> And if you summarize all two hundred documents, you haven't really helped him.
+> You've given him two hundred shorter documents. What he actually wants is: these
+> three need you today, the rest can wait a week.
+>
+> Nobody sells that, because offering to skip things means claiming you know what's
+> safe to skip. That's a much bigger claim than 'we read everything,' and most
+> vendors won't make it. Which is exactly why it's open."
+
+**3. Proof of when it arrived.**
+
+> "Third one is about the record, not the reading.
+>
+> If a demand letter gets faxed in at five on a Friday and somebody scans it into
+> the system on Monday — when did Hanover receive it? Legally, Friday. But their
+> system might only have a Monday timestamp. And in a bad-faith case the timeline
+> *is* the evidence. The other side's lawyer builds a chronology — we sent it on the
+> third, you responded on the twenty-eighth.
+>
+> Every vendor's product starts after the document is already in the queue. Nobody's
+> establishing when it actually arrived, at the front door, across all the channels,
+> in a form you could hand a regulator two years later."
+
+> 📖 **This one is about the record, not the reading.** Regulators and courts ask two
+> questions: when did you receive it, and how fast did you respond. The gap between
+> when a document hit the fax line and when it got a timestamp in the system is
+> where carriers lose these cases — they can't prove when the clock started, so the
+> other side's version of the timeline stands.
+
+**4. The exception queue.**
+
+> "And the last one is the opposite of what it sounds like — it's not about
+> automating more.
+>
+> If you automate the easy eighty percent, the twenty percent that's left isn't
+> twenty percent of the old job. It's the hardest twenty percent, back to back.
+> Before automation an adjuster's day was a mix — a few quick ones, a few hard ones.
+> After, every single file that reaches a human is a hard one. All day.
+>
+> So you get burnout, you get slower handling because each file genuinely is harder,
+> and you lose your best people, because they're the ones you handed the hard queue
+> to.
+>
+> Nobody will say that out loud. Every vendor's story ends at 'your adjusters are
+> freed up for higher-value work,' which doesn't survive five minutes with someone
+> who actually manages adjusters."
+
+> ⚠️ **Don't get this backwards.** It is NOT "build another queue that automates the
+> complex cases." It's about what automation does to the humans who get the residual.
+
+### The turn for open ground
+
+> "I only used the first one. And honestly, two of the others are second-meeting
+> conversations, not first-call material. The exception queue I left alone for a
+> different reason — we don't have a position on it either. It'd be a bit rich to
+> call it open ground and then have nothing to say about it."
+
+*(That last line is the strongest thing in the section — it's the same test I applied
+to competitors, applied to my own side.)*
+
 ### Two questions to have ready
 
 **"How did you find the four?"**
