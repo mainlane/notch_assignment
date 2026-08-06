@@ -337,6 +337,88 @@ ones rated High and Highest can take this work without ever being in the room.
 > be doing on this call, because he's not there to win a comparison. He's there to
 > make sure a comparison happens at all."
 
+### Claims that have become wallpaper
+
+**The frame that ties all four together:** none of them survive a follow-up
+question. Three of them fail the exact same one — *of what?* That's the rule I wrote
+in my own README: no number without a denominator.
+
+> "The other half of part one is the claims that have gone stale. And the thing they
+> all have in common is none of them survive one follow-up question."
+
+**1. "Purpose-built for insurance."**
+
+> "Liberate says it, FurtherAI says it, Roots says it. And so does Notch — we say a
+> version of it too. When four companies say the same sentence it stops being a
+> differentiator, it's just table stakes phrased as a claim."
+
+*(Saying Notch is guilty of one of the four is cheap to say and makes the other
+three land harder. Don't skip it.)*
+
+**2. A big percentage with nothing behind it.**
+
+> "Liberate publishes two different resolution rates for the same metric — eighty
+> and eighty-eight. And FurtherAI says ninety percent of claims automated, but when
+> you read it, it's ninety percent of *intake*.
+>
+> Which isn't a lie, it's just a number with the denominator taken off. Intake is
+> the first step of a claim and it's the easiest one, because it's the structured
+> part — name, date, policy number, what happened. Everything expensive comes after
+> that. So ninety percent of intake isn't ninety percent of the claim."
+
+> 📖 **What intake is:** a claim goes report → investigate → evaluate what it's worth
+> → negotiate → pay → close. Intake is step one. It's the easy step.
+>
+> ⚠️ **Why I cut "90% of the easiest 10% is 9%":** the logic was right, but I'd made
+> up the 10% — I didn't actually know what share of claims work intake is. In a
+> document arguing that vendors publish numbers with nothing behind them, that's the
+> one mistake it can't make. Make the point without inventing a figure.
+
+**3. "99% accuracy."**
+
+> "Ninety-nine percent measured on documents the vendor picked. Accuracy only means
+> something against a specific pile — and if you get to choose the pile, clean typed
+> forms, ninety-nine isn't hard. Hanover's actual mail is handwritten notes, faxes
+> that came through crooked, two-hundred-page packets with exhibits stapled in.
+> Nobody publishes accuracy on that.
+>
+> And it doesn't really matter anyway, because when the one percent goes wrong it's
+> Hanover's problem. The regulator doesn't go after the software company. So it
+> sounds like reassurance and it isn't."
+
+> 📖 **Why the carrier eats the error:** Hanover holds the insurance license, Hanover
+> owes the duty to the policyholder, Hanover is the one defending the bad-faith
+> suit. You can't outsource that liability to a vendor. So "99% accurate" transfers
+> no risk at all — the 1% lands entirely on the carrier, and one miss inside it can
+> be a $9.2M problem.
+
+**4. "Deployed in weeks."**
+
+> "Everybody advertises deployment speed, and Liberate's own site gives four
+> different numbers, six weeks to four months. But the honest problem is it's
+> measuring the wrong thing. Nothing at a carrier this size is gated by
+> implementation. It's gated by security review — and that alone can be two or three
+> months."
+
+> 📖 **The word is security review** (sometimes "third-party risk assessment"), plus
+> procurement and legal contracting. At a public carrier it can run 8–12 weeks
+> before anyone touches a system. Vendors quote the clock that starts *after* that.
+
+### ⚠️ The counter I need to be ready for
+
+Notch's fact sheet says **"4–6 weeks average to production for first workflow"** —
+and I use it as the proof point for Message 3. So I'm criticising a deployment-time
+claim in Part 1 and leaning on one in Part 2. Say the qualifier before they do:
+
+> "And I'd point out I used that same kind of number in Part 2 — the four to six
+> weeks. The difference is I'd want us to say four to six weeks *from what.* From
+> contract signature, or from the day we get data access? Because if it's the second
+> one, his real answer is six weeks plus however long his security team takes. I'd
+> rather we said that than let him find out."
+
+That answer is worth more than the criticism itself — it shows I applied the same
+test to my own side.
+
 ### Two questions to have ready
 
 **"How did you find the four?"**
