@@ -808,4 +808,64 @@ own boss.
 
 ---
 
-*More sections to come: Part 3 and the wrap-up.*
+## PART 3 — THE ASSET
+
+⚠️ **Keep the two executives straight.** **Dick Lavey, the COO**, is the one who said
+they've got AI reading 100–300 page claims files. **Jack Roche, the CEO**, is the
+"reusable capabilities, reduce complexity" quote I use against the platform pitch. I
+use both. Don't blur them.
+
+> "Part three is the biggest format call I made. I built a two-sided worksheet. Side
+> A gets filled in during the call, side B is the AE's notes. I called it The Ten-Day
+> Clock.
+>
+> Here's how I got there. A one-pager, a talk track, a battlecard — underneath,
+> they're all the same format. They're all ways of asserting something about what we
+> do. And the problem is that on this call, every assertion we could make has already
+> been answered by their own COO. The second the AE says 'we read your documents,'
+> the buyer's thinking *we already do that.*
+>
+> So a worksheet doesn't assert anything. It asks him about his own process.
+>
+> And the actual mechanism is this — there are six questions on side A, and he won't
+> be able to answer all of them. He won't know how many demand letters with deadlines
+> come in a month. He probably won't know how one buried on page eighty-four gets
+> noticed today. That silence does more work than anything the AE could have claimed,
+> because it's his own gap, not our pitch.
+>
+> The other reason, and honestly this is the strategic one — a worksheet needs no
+> reference customer. Every other format eventually needs proof, a logo, a case
+> study. We don't have one in US claims. So I picked the format that doesn't need
+> one.
+>
+> And the battlecard specifically, because that was the real alternative. A battlecard
+> needs a competitor you can attack. The competitor that most needs beating here is
+> Hanover's own team. You can't attack the buyer's own work in front of him. So the
+> mechanism just doesn't work.
+>
+> And it's two-sided because the AE asked two questions — what do I say, and what do
+> I bring. Side B is what he says. Side A is what he brings."
+
+**Then name the cost — good walkthroughs do:**
+
+> "The risk I took is that it's unusual. If the AE runs it like a form, it's a
+> disaster. It only works if he treats it as the structure of a conversation — which
+> is why side B has the opener and the landmines on it, so he's not just reading
+> questions off a page."
+
+*(That's also my pre-loaded answer to "a worksheet on a first call — isn't that
+odd?")*
+
+### The four things I nearly left out of this section
+
+1. **The mechanism** — he *can't answer* some of the questions. That silence is the
+   pitch. Don't soften this into "questions that point to why Notch is relevant."
+2. **It needs no reference customer.** The strategic half. Every other format
+   eventually needs a logo or a case study; Notch has none in US claims.
+3. **All three alternatives are assertion formats.** A worksheet is a question
+   format. Cleaner than listing them one by one.
+4. **Two-sided because the AE asked two questions.** What do I say / what do I bring.
+
+---
+
+*Still to come: the wrap-up, and the rejected list.*
