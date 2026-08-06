@@ -1,0 +1,233 @@
+# My walkthrough — in my own words
+
+This is the version I actually say out loud. Plain language, short sentences,
+nothing in here I can't explain if someone stops me.
+
+Built as I talked it through. `WALKTHROUGH-SCRIPT.md` is the strategy behind it;
+this is the spoken version.
+
+---
+
+## THE INTRO
+
+### Beat 1 — who I am, and the rule
+
+> "So — I'm not from insurance. I've worked around it. I was at Parloa and we had
+> insurance customers, but that's phone-support world, not claims.
+>
+> So I set this up so I wouldn't have to fake it. One rule before I started:
+> everything in the final doc has to be something I can say out loud and defend.
+> If I couldn't verify it, I cut it or I flagged it."
+
+### Beat 2 — what I thought the answer was
+
+> "I also wrote down what I *thought* the answer was before I did any research —
+> I put it in the project README on purpose, so I'd notice if it turned out to be
+> wrong.
+>
+> What I wrote was: this is an efficiency story. Cost per touch. Basically, what
+> does it cost us every time a person has to handle a piece of paperwork, and how
+> do we get that number down.
+>
+> It turned out to be wrong."
+
+### Beat 3 — STOP
+
+Don't fill the silence. They'll ask what it was.
+
+### Beat 4 — why it died
+
+Three reasons, in this order. The third one turns into the pitch.
+
+> "First one's simple — it's the obvious answer. I went and read what every vendor
+> in this space actually publishes, and they're all already saying it. So the buyer
+> has stopped hearing it.
+>
+> Second, their costs are high for a reason. Thirty-three offices across
+> twenty-three states, to stay close to the agents who sell their policies. That's
+> on purpose, it's not waste. Offering to fix it says you didn't understand the
+> business.
+>
+> But the real one is that cost per touch is a phone-support way of thinking. It
+> counts how *many* things you handle, not what they're *worth*. A lawyer's letter
+> with a ten-day deadline on it and a repair estimate from a body shop both count
+> as one thing. So if you build a system to drive that number down, you get
+> something that's really fast at not noticing which piece of paper is the
+> dangerous one.
+>
+> Which is the actual problem. So my starting metric was the thing causing it."
+
+### Beat 5 — STOP again
+
+### Beat 6 — the pivot
+
+This is the sentence the whole document hangs on.
+
+> "Hanover already built AI that reads long claims documents. Their COO said so on
+> the Q1 earnings call — medical records, claims files, a hundred to three hundred
+> pages, what used to take hours now takes minutes.
+>
+> So the pitch can't be 'we can read your documents.' They already do. It has to be
+> the part reading doesn't solve — which document has a deadline on it."
+
+Then stop and let them pick where to go.
+
+### Notes on delivery
+
+- **Two silences in ninety seconds** — after "it turned out to be wrong," and after
+  "the thing causing it." They're doing work. Every question they ask after that is
+  one I already have an answer to.
+- **Don't lead with AI.** It's in the wrap-up of the doc and I have a good answer
+  ready if they ask. Volunteering it in sentence two puts the conversation on
+  authorship before I've shown any judgment.
+- **Parloa is not a credential.** It's where my wrong instinct came from. Framing it
+  as "but I'm a little bit familiar with insurance" is the worst of both — it
+  weakens the rule and invites "familiar how?"
+
+---
+
+## STUFF I NEED TO ACTUALLY UNDERSTAND
+
+Plain-English versions of things that came up. If I can't say these, I shouldn't
+use the words.
+
+### What is Hanover?
+
+A property & casualty insurer. About $6.3B in premium. Two halves:
+
+- **Personal lines** — home and auto for individuals.
+- **Commercial lines** — insurance for businesses: their buildings, their
+  vehicles, workers' comp, liability.
+
+They don't sell direct like GEICO. They sell through **independent agents** — which
+is exactly why the 33 offices in 23 states exist. They stay physically close to the
+agents who sell their policies. That footprint is a strategy, not waste.
+
+Claims org: ~1,400 people, ~325,000 claims paid per year.
+
+### Cost per touch
+
+Take the whole cost of running the operation — people, systems, overhead — and
+divide it by the number of times a person has to handle something. "A touch" is one
+handling event: one email read, one letter opened, one file picked up.
+
+It comes from call centers. It's how outsourcing contracts get priced and it's the
+standard argument for automation: a human handles it for $6, a bot handles it for
+30 cents, so cut the number of times a human handles it.
+
+**Why it's the wrong lens here:** it counts events and treats them all as equal. A
+lawyer's letter with a ten-day clock and a body shop repair estimate are both one
+event. Same weight. So optimizing for it builds a system that's efficient at not
+knowing which document is the expensive one.
+
+Don't say "touch" on the call. Say "every time someone has to handle a piece of
+paper."
+
+### The two document flows — this is the one to get right
+
+Both involve fat documents. For opposite reasons.
+
+**Flow 1 — new business (underwriting).** A company wants insurance. Their broker
+sends Hanover a "submission": the application, five years of claims history, a list
+of every building they own, forms. For a big commercial account that really does run
+to hundreds of pages. An underwriter reads it to decide *do we want this risk, and
+at what price.* Hanover's COO said they got 70,000 of these in one line of business
+last year and admitted some good ones get missed because underwriters run out of
+capacity. So they built AI to read them and surface the good ones.
+
+→ **Missed document = lost revenue.**
+
+**Flow 2 — claims.** Something bad already happened. A claim is open. Now documents
+pour in about it: medical records, police reports, repair estimates, letters from
+the other side's lawyer. A demand package from a plaintiff's firm is routinely 200+
+pages — medical chronology, every bill, exhibits — and somewhere inside is a letter
+saying *accept our offer within ten days or we go to trial.*
+
+→ **Missed document = a bad-faith verdict.**
+
+**Nobody reads a 200-page packet to find new business.** Underwriting reads long
+documents to find opportunity. Claims reads long documents to avoid catastrophe. My
+scenario is entirely flow 2.
+
+### Careful: the line that's an argument, not a fact
+
+My sharpest line is *"software built to spot your best new business will bury a
+deadline letter."*
+
+That's reasoning by analogy. Their triage engine was built for submissions, where
+the job is ranking by opportunity. I'm arguing that if you extend that same engine
+into claims, it'll keep ranking by opportunity, because that's what it was designed
+to do. **I don't have proof of how their claims AI actually ranks things.**
+
+So don't assert it. Ask it — which is already how I wrote it in the landmines
+section:
+
+> "Was it built to rank by opportunity or by consequence? Those sort the same
+> document very differently."
+
+If he says "our claims AI isn't the underwriting engine," I lose nothing. I say
+**"good, then you're halfway there — how does it rank?"** and I'm still in the
+conversation. If I'd asserted it as fact, I'm now wrong in public.
+
+**Safe version if it comes up:**
+
+> "You've already got AI reading claims files — your COO said so. My question isn't
+> whether it can read them. It's what it does with what it finds. Summarizing tells
+> you what's in the document. It doesn't tell you which one is on a clock."
+
+### Why the deadline, and not something else
+
+The lawyer's letter beats the repair estimate for two reasons stacked:
+
+1. It has a **clock** — a legal deadline. Often ten days, sometimes thirty,
+   depends on the state.
+2. It has **consequence** — miss it and the policy limit stops protecting you.
+   That's the Harvey case: $100,000 policy, $9.2M judgment.
+
+The repair estimate has neither. If it sits three days, nothing happens.
+
+**But the pitch is not "rank the deadlines against each other."** It's one step
+earlier. Right now the pile isn't ranked at all — it's in arrival order.
+
+> "It's not that we're ranking deadlines against each other. It's that today nothing
+> is ranked at all — it's just in the order it showed up. A demand letter with a
+> ten-day clock sits behind whatever came in before it."
+
+**Why sort on the deadline specifically:** consequence is the real target, but you
+can't measure consequence on page one. A deadline you can actually detect, and it's
+the closest reliable stand-in — a document with a legal clock on it is nearly always
+the expensive one. That's why the pitch narrows to *"which document has a deadline
+on it"* instead of something fuzzy like "which document is important."
+
+---
+
+## CORRECTIONS TO MAKE IN THE DOC
+
+Found while checking the sheet against the brief and the research.
+
+1. **"71% claims satisfaction score" is actually NPS.** Hanover's May 2026 investor
+   deck p.23 says *"71% Net promoter score."* The argument doesn't change — offering
+   a 15–20% CSAT/NPS lift to a 71-NPS claims org still lands the same way — but a
+   claims person will hear the slip. Say **"71% claims NPS."**
+
+2. **Fax and mail aren't in the brief's channel list.** The brief names *email,
+   portal upload, chat, SFTP*. Side A says *portal / email / fax / agent / mail*, and
+   the fax detail carries the whole ordering argument. It's defensible — it's from
+   Hanover's own Jan 2026 claim guides, fax 508-926-5660 shared across ten-plus
+   queues — but I'm adding channels the brief didn't give me. Don't let it land as a
+   correction. Frame it as *"your published guides list more paths than the four I'd
+   have guessed."*
+
+3. **Harvey v. GEICO — the $9.2M is right, "two days" has a source conflict.**
+   $100K limits, $8.47M underlying wrongful-death verdict, $9.2M judgment against
+   GEICO, Florida Supreme Court reinstated 4–3. One source says limits were tendered
+   two days after the accident, another says nine. Say **"within days"** and I can't
+   be wrong on the one hard number in Message 1.
+
+4. **CLARA isn't in the Part 1 table but is the named threat in the wrap-up.** If
+   it's the thing that beats us, someone will ask why it isn't a row. Answer: the
+   table is threats *to this deal today*; CLARA is a threat to the *product*.
+
+---
+
+*More sections to come as I work through Parts 1, 2, 3 and the wrap-up.*
