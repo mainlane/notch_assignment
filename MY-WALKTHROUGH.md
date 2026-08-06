@@ -8,14 +8,28 @@ this is the spoken version.
 
 ---
 
-## THE ONE RULE FOR THE WHOLE CONVERSATION
+## TWO RULES FOR THE WHOLE CONVERSATION
+
+### Rule 1 — diagnosis is not a landing
 
 Every time I trail off and think *"I don't know where to go from here"* — it's
 because I stopped at the diagnosis and never delivered the turn.
 
-**Diagnosis is not a landing. Get to "so the pitch has to be this instead."**
+**Get to "so the pitch has to be this instead."**
 
-That's true for the intro, and it's true for every section below.
+### Rule 2 — don't say what I concluded, say what I checked
+
+If I feel like I'm reading the document aloud, it's because I am. They've already
+read it. The walkthrough is the *reasoning that produced it.*
+
+Every section is the same shape:
+
+> the obvious answer was X → so I went and checked → here's what I found → so I went
+> with Y instead
+
+Two checks that came back no, one thing that came back yes, then a decision. That
+shape works for the intro, for "why this angle," for Part 3, and for every rejected
+item.
 
 ---
 
@@ -564,4 +578,61 @@ bake-off, but they aren't a row in the table.
 
 ---
 
-*More sections to come as I work through Parts 2, 3 and the wrap-up.*
+## PART 2 — THE MESSAGE
+
+### The positioning statement
+
+> **Claims doesn't have a document problem. It has an ordering problem.**
+
+📖 **"Document AI"** is just a category name — software that reads documents and
+pulls information out of them. The old version was OCR, which only turned a scan
+into text. Modern document AI works out what kind of document it is, pulls specific
+fields like dates and dollar amounts, and can summarize. **I don't have to use the
+term.** "Software built to read documents" is plainer and I never have to defend it.
+
+### Why this angle
+
+*(This is Rule 2 in action: two checks that came back no, one that came back yes,
+then a decision. About ninety seconds, and I never describe the document.)*
+
+> "So, why this angle.
+>
+> The obvious pitch for claims software is 'we'll save you money.' So the first
+> thing I did was go check whether Hanover actually needs saving. And two things said
+> no.
+>
+> One, their costs are high on purpose. Thirty-three offices, twenty-three states, so
+> they stay close to the agents who sell their policies. That's a strategy, not
+> waste.
+>
+> Two, they're already better than the industry at controlling what they actually pay
+> out. So the easy savings are gone. They've done that work.
+>
+> So then the question becomes — okay, what *is* getting worse? And that's in their
+> own filings. They've set aside thirty-one percent more money for big liability
+> lawsuits in two years, and their CEO said on the record that severity is
+> dramatically higher than it used to be.
+>
+> So the money isn't in doing the cheap work faster. It's in not blowing one
+> expensive case."
+
+**The line that makes it a positioning decision and not just a preference:**
+
+> "And that's really the whole call I made. I'm not selling a cost saving, I'm
+> selling an avoided loss. Which matters, because a cost saving has to compete with
+> every other cost-saving project they've got on the list. Not losing a
+> nine-million-dollar verdict doesn't compete with anything."
+
+**Then why *ordering* specifically:**
+
+> "And then why ordering, rather than reading or speed — because they already read
+> the documents. Their COO said so on the earnings call. So reading isn't the gap.
+> The gap is what you do with it once you've read it.
+>
+> Which is the whole positioning statement. Claims doesn't have a document problem.
+> It has an ordering problem."
+
+---
+
+*More sections to come: three core messages, three things left out, Part 3 and the
+wrap-up.*
