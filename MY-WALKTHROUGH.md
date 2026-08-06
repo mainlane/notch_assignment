@@ -1060,4 +1060,63 @@ to "how much of this did AI write?" before they ask it:**
 
 ---
 
-*Still to come: the rejected list.*
+## THE REJECTED LIST
+
+📖 **Two different requirements, don't confuse them.** Part 2 asked for *"two or three
+things you deliberately chose not to say to this buyer"* — that's a **document**
+requirement and I've met it with three. The ground rules separately say *"expect
+questions about what you rejected, not just what you kept"* — that's about the
+**conversation**, it isn't capped at three, and it's them telling me in advance what
+they'll push on.
+
+So when they ask *"what else did you cut?"*, I either repeat the three from the doc,
+or I have more. Five of the seven are already covered above:
+
+| Rejected | Where it's covered |
+|---|---|
+| The efficiency / cost-per-touch angle | The intro |
+| Notch's headline numbers | Part 2, things left out |
+| Phoenix | Part 2, things left out |
+| "AI Operating System" | Part 2, things left out |
+| "90% of the easiest 10% is 9%" | Part 1, wallpaper |
+
+The two that aren't:
+
+### The org-chart finding
+
+The brief says the AE is meeting *"the VP of Claims Operations."* Hanover doesn't
+have one — two SVPs split the work. So I found an error in the thing I'm being graded
+on, had it in for several drafts, and cut it.
+
+> "I did find one thing about them I decided not to use. There isn't actually a VP of
+> Claims Operations at Hanover — two SVPs split that work. It was in for a few drafts
+> and I took it out, because the brief builds that role as the scenario. Correcting
+> it reads as point-scoring, and it costs me my opening for no gain."
+
+### The regulatory citation
+
+> "I also had a Texas bulletin I liked, supporting the point that the carrier eats
+> the vendor's error. I cut it because Hanover's biggest states are Massachusetts and
+> Michigan. I'd picked it because it was the crispest quote I found, not because it
+> was the relevant one — which is backwards, and a sharp reader would spot it."
+
+*(Small, but it's a clean example of my own sourcing rule catching me rather than
+catching someone else.)*
+
+---
+
+## IF I GET STUCK
+
+Three sentences that are always available and always true:
+
+- *"I don't know — here's how I'd find out."* Then name the actual source.
+- *"That's the strongest argument against my pick, and here's the cost I accepted."*
+- *"I had two hours. That was the trade I made, and here's what I'd have done with
+  more."*
+
+They wrote the time cap into the brief and asked me to name what I cut. Using that is
+compliance with the assignment, not an excuse.
+
+**And if they use a term I don't know:** ask. *"I don't know that one — what does it
+cover?"* is a better look than guessing. The whole premise of my opening is that I
+won't fake it.
