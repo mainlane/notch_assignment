@@ -197,6 +197,47 @@ conversation. If I'd asserted it as fact, I'm now wrong in public.
 > whether it can read them. It's what it does with what it finds. Summarizing tells
 > you what's in the document. It doesn't tell you which one is on a clock."
 
+### "The expensive tail" — what that actually means
+
+**Tail** = how long it takes for a claim to be fully paid out and closed.
+
+- **Short tail** — hail dents your car, body shop fixes it, done in three weeks.
+  Hanover is excellent at these: ~80% of auto damage settled by virtual appraisal.
+- **Long tail** — someone slips in a parking lot. You don't know for years how badly
+  they're hurt. Surgery? Lawsuit? Jury award? That claim can stay open five or seven
+  years with money trickling out the whole time.
+
+**Reserves** = when an insurer opens a claim, they estimate what it will eventually
+cost and set that money aside on the balance sheet. It's a prediction, and it's
+publicly reported.
+
+So "reserves for large liability lawsuits up 31% in two years" ($663M → $870M) is
+Hanover, in their own filings, saying *we now think these claims will cost us a lot
+more than we used to think.* Their CEO said it out loud too: liability severity is
+*"dramatically higher than it was historically."*
+
+**Why this is the connective tissue for the whole pitch:** the short-tail stuff is
+where efficiency lives and they've already wrung it out. The long-tail stuff is where
+the money is going now. And **demand letters and legal deadlines only exist in the
+long tail.** So the deadline angle isn't a random wedge — it aims at exactly the part
+of their book that's getting more expensive, by their own numbers.
+
+⚠️ **"Tail" is jargon with two meanings** (long-duration claims, and rare
+catastrophic outcomes). My doc slightly blends them. Don't say it — say the plain
+version:
+
+> "The cheap, fast claims are where efficiency lives, and they've already done that —
+> eighty percent of their auto damage is settled virtually. What's getting more
+> expensive is the slow stuff. The claims that take years and end up in court.
+> They've put aside thirty-one percent more money for those in two years, and their
+> CEO said on the record that liability severity is dramatically higher than it used
+> to be.
+>
+> And that's the part with deadlines in it. Nobody sends a ten-day demand letter
+> about a windshield."
+
+*(That last line does more work than the 31% does.)*
+
 ### Why the deadline, and not something else
 
 The lawyer's letter beats the repair estimate for two reasons stacked:
