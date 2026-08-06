@@ -252,4 +252,104 @@ Found while checking the sheet against the brief and the research.
 
 ---
 
-*More sections to come as I work through Parts 1, 2, 3 and the wrap-up.*
+## PART 1 — THE LANDSCAPE
+
+**The frame, and it's what makes this a decision instead of a list:** the table is
+not sorted by who has the best product. It's sorted by **how hard they are to see
+coming.** The two rated Low are the ones I'd actually be in a bake-off against. The
+ones rated High and Highest can take this work without ever being in the room.
+
+### Opening
+
+> "So, part one, the landscape. The brief gave me FurtherAI and Liberate and said
+> find at least two more. I found four more, and honestly the four I found matter
+> more than the two I was given.
+>
+> And the thing I'd point out about this table is it's not ranked by who's got the
+> best product. It's ranked by how likely they are to take this deal — and the ones
+> at the top are the ones that never show up as a competitor."
+
+### FurtherAI — Low
+
+> "FurtherAI's real, they raised $25M from a16z last year. But if you look at who
+> they actually name as customers, it's all brokers and MGAs — Leavitt, McGowan,
+> Accelerant. Not one carrier claims department. And what they do is read
+> applications for the people writing new policies. So it's the other side of the
+> house. It's a good company aimed at a different problem."
+
+### Liberate — Low
+
+> "Liberate's bigger, $50M Series B. And they do say 'claims' on their site. But
+> when you look at what they actually do, it's voice, SMS, email — they're having
+> conversations. Taking a claim over the phone. Which is a real job, it's just not
+> this one. Nothing arrives as a document.
+>
+> They'll be in the room, though. Same budget, same sponsor. They're just not
+> competing for the same work."
+
+### Roots — High *(now called Bevaya)*
+
+> "Roots is the first one that actually worries me. They do exactly this job — sort
+> claim documents, 70-plus document types, push it straight into the claims system.
+> And here's the part that matters: they're live in Guidewire's app store,
+> validated, since January. Hanover has run Guidewire ClaimCenter since 2007. So
+> that app store is basically where they shop. Roots is already sitting on the
+> shelf, and we're not."
+
+### Indico — Medium
+
+> "Indico does more or less the same job and they've got real carrier logos —
+> Allstate, Markel, Everest. And Guidewire is an investor in them.
+>
+> I put them medium rather than high because that's a relationship, not a listing.
+> Roots is something Hanover can go find today. Indico is someone who'll get
+> introduced."
+
+### CCC — High
+
+> "CCC's the one I almost missed. They've got a product specifically for evaluating
+> demand packages, which is exactly the wedge I'm pitching. But the bigger issue is
+> they're probably already in the building — about 80% of Hanover's auto damage is
+> settled through virtual appraisal, and CCC is who does that.
+>
+> So for CCC this isn't a sale, it's a line item added to a contract that already
+> exists. No procurement, no security review, no new vendor. That can kill this deal
+> without anyone ever calling it a competition."
+
+### Hanover's own team — Highest
+
+> "And then the highest, which is their own team. They've already built it. Their
+> COO said on the Q1 call they've got AI summarizing medical records and claims
+> files, hundred to three hundred pages. They've got a named tool, Triage Pro. Their
+> investor deck lists document summarization and AI-enabled triage as already in
+> flight. And their CEO has said publicly they're building reusable AI capabilities
+> to *reduce complexity*.
+>
+> So the argument against us isn't 'your product is worse.' It's 'why is this a
+> vendor and not a ticket on our own roadmap?' And you never get to answer that,
+> because it doesn't happen in a meeting you're invited to."
+
+### The turn — don't skip this
+
+> "Which is the whole reason the table looks like this. The three that can actually
+> kill this deal — Roots, CCC, and Hanover themselves — none of them arrive as a
+> bid. Two of them are already inside the building. That changes what the AE should
+> be doing on this call, because he's not there to win a comparison. He's there to
+> make sure a comparison happens at all."
+
+### Two questions to have ready
+
+**"How did you find the four?"**
+> The Guidewire ClaimCenter Marketplace. Hanover has run ClaimCenter since 2007, so
+> that's literally where they shop for this. Looking at what's already validated
+> there is a better competitive scan than searching "AI claims vendors."
+
+**"Where's CLARA?"** — I name CLARA in the wrap-up as the reason I'd lose a
+bake-off, but they aren't a row in the table.
+> "The table is threats to this deal today. CLARA is a threat to the product — they
+> shipped in July, aimed at exactly this, and that's why closing the evidence gap is
+> number one on my week list."
+
+---
+
+*More sections to come as I work through Parts 2, 3 and the wrap-up.*
