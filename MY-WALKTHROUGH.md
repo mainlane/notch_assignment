@@ -632,7 +632,116 @@ then a decision. About ninety seconds, and I never describe the document.)*
 > Which is the whole positioning statement. Claims doesn't have a document problem.
 > It has an ordering problem."
 
+### The three core messages — and why in this order
+
+> "I picked these three on purpose, and the order matters. One is what's different.
+> Two is why it's safe. Three is why it's easy to start."
+
 ---
 
-*More sections to come: three core messages, three things left out, Part 3 and the
-wrap-up.*
+#### Message 1 — sort by deadline, not by arrival
+
+**Say:** "Your queue is sorted by when things arrived, not by what they cost you."
+
+**Proof from the fact sheet:** *"time-sensitive demand detection, deadline
+prioritization."* The one line on the sheet no competitor's public copy claims.
+
+**The Harvey case — how to frame it.** ⚠️ Don't present it as a case I discovered.
+It's one of the best-known bad-faith cases in the industry; a claims VP will likely
+know it, and presenting it as a find reads naive. Present it as *what I went looking
+for*:
+
+> "I went looking for what actually happens when one of these gets missed. The case
+> that kept coming up was Harvey v. GEICO. Hundred thousand dollar policy, ended in a
+> nine point two million dollar judgment against the insurer.
+>
+> And the reason it's the right example is GEICO did the money part right — they paid
+> the full policy limit within days of the accident. They still lost, because of how
+> one request inside the file got handled.
+>
+> So it's not a speed-of-payment problem. It's a did-you-miss-the-item problem. Which
+> is the whole argument for ordering."
+
+⚠️ Say **"within days,"** not "two days." My sources disagree on two versus nine and
+it changes nothing.
+
+---
+
+#### Message 2 — it works inside your rules
+
+**Say:** "It runs your procedures. It doesn't have opinions about coverage."
+
+**Proof:** *"Agents do not make adjudication or legal decisions… configurable
+guardrails based on the customer's SOPs, and full traceability."*
+
+📖 **What this actually means.** The thing that scares people about AI in claims is
+it making a decision it shouldn't — deciding whether a claim is covered, what to pay,
+whether to deny. Those are legal decisions, regulated in every state, and *"the model
+decided"* is not a defense. Hanover answers for it either way.
+
+📖 **The regulator bit, plainly.** The narrower the tool, the easier it is to get
+approved. Hanover has an internal AI governance function that has to sign this off. A
+tool that sorts mail is a *much* shorter review than a tool that decides whether you
+owe someone money. It's not a product benefit — it's a **procurement-speed** benefit.
+
+> "Second one is it works inside your rules — and this isn't really a selling point,
+> it's a gate.
+>
+> What scares people about AI in claims is it making a call it shouldn't. Deciding if
+> something's covered, or what to pay. Those are legal decisions, and 'the model
+> decided' doesn't hold up.
+>
+> So the message is just: it doesn't do that. It sorts and routes, it follows the
+> procedures they already wrote, and everything's logged.
+>
+> And the practical reason that matters is the narrower the tool, the faster it gets
+> approved internally. Sorting the mail is a much easier conversation with their
+> compliance team than a tool that decides whether they owe someone money.
+>
+> I'd hold it for the back half though. Nobody buys because you're safe. But you can
+> definitely lose because you're not."
+
+---
+
+#### Message 3 — prove it before you buy it
+
+**Say:** "Run it on 90 days of closed files. Nobody acts on what it finds. If it
+doesn't spot deadlines faster than your team does today, we've cost you nothing."
+
+**Proof:** *"4–6 weeks average to production for first workflow"* + full **Guidewire**
+integration + SOC 2 Type 2, ISO 27001, US-only data residency.
+
+⚠️ It's **Guidewire**, not "guardrail." Guidewire is Hanover's claims system — the
+software their whole claims department runs in. They've had it since 2007.
+
+📖 **Closed files** = claims already finished, where you know how it turned out. So
+you run the system over them, nobody acts on anything, and you compare what it
+flagged against what actually happened. Zero operational risk, zero regulatory risk,
+real answer. (Same idea as a sandbox / simulation run at Parloa.)
+
+📖 **The regulator bit here.** Hanover has to document and govern its AI use
+regardless — that's a regulatory expectation now. One accepted way to validate an AI
+system is to compare its output against what qualified people decided. Which is
+exactly what this trial is. So it isn't only a sales pilot — it produces the evidence
+their own governance team needs anyway.
+
+> "Third one is prove it before you buy it. Run it on ninety days of closed files —
+> already finished, outcome known. Nobody acts on what it finds. Then compare what it
+> flagged against what actually happened.
+>
+> What I like about it is it doesn't ask him to trust us. It asks him to check.
+>
+> And there's a second thing. They have to document and govern their AI use anyway.
+> One accepted way to validate an AI system is to compare it against what qualified
+> people decided — which is exactly what this is. So it's not just a sales pilot, it
+> generates the evidence their own governance team needs."
+
+📖 **The supporting proof points in plain terms:** four to six weeks to get a first
+workflow live; it plugs into Guidewire, which they already run; SOC 2 Type 2 and ISO
+27001 mean an outside auditor has checked their security controls over time; US-only
+data residency means the data never leaves the country. **None of these win
+anything** — they just stop the security review from killing it.
+
+---
+
+*More sections to come: three things left out, Part 3 and the wrap-up.*
