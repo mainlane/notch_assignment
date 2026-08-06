@@ -866,6 +866,110 @@ odd?")*
    format. Cleaner than listing them one by one.
 4. **Two-sided because the AE asked two questions.** What do I say / what do I bring.
 
+### What's actually on the sheet, and why
+
+#### Side A — the frame
+
+📖 **The $640M.** Three companies — EvenUp, Supio, Eve — have raised roughly that
+between them, selling AI to **plaintiff's personal injury firms** for producing
+demand packages: the medical chronology, the itemised bills, the exhibits. EvenUp
+runs 10,000 cases a week and its headline pitch is *"+69% likelihood of hitting
+policy limit."*
+
+> "A demand package used to take a paralegal three weeks. Now it's software. So the
+> volume and the page count of what lands in an adjuster's inbox is about to be set
+> by somebody else's product. That's the why-now — and it's the only one that
+> survives a well-run claims department saying 'we're fine, we'll look at this next
+> year.' It's not that Hanover got worse. It's that the other side got faster."
+
+#### Side A — why those six questions
+
+**It's a designed arc, not a list.**
+
+- **Q1** how demands arrive · **Q2** hours to reach the right file · **Q3** who reads
+  page 1 → **he can answer all three.** He feels competent, he's talking about his own
+  operation, rapport is building.
+- **Q4** how a deadline on page 84 gets noticed · **Q5** how many deadline letters a
+  month · **Q6** how you'd know if one was missed → **he probably can't answer any.**
+
+> "The order is the whole design. If you lead with question six it's an ambush. If he
+> gets there having answered the first three, he's walked himself into it.
+>
+> And six is the one that lands, because the honest answer is *you find out when you
+> get sued.* There's no feedback loop. Which is why it never gets budget — nobody can
+> see it."
+
+#### Side A — the footnote
+
+*"Every channel above is from Hanover's own published claim guides."*
+
+> "That line's there for credibility. I didn't guess at their process or use a
+> generic list — I read their own agent-facing PDFs, updated January 2026. And it
+> means if he says 'we don't really get faxes,' the AE isn't arguing with him. He's
+> pointing at Hanover's own document."
+
+⚠️ **Handle carefully.** As *"look how messy your intake is"* it humiliates him and
+the call is over. As *"this is what every carrier's intake looks like — the question
+is which of these paths a demand can take"* it's the most credible thing the AE says
+all meeting.
+
+#### Side A — the question to ask all three vendors
+
+Not *"how accurate are you"* but ***"how many deadline documents do you miss, on our
+files?"***
+
+📖 **Why: the two errors are wildly unequal.** Miss a real deadline → potentially
+millions. Flag something that turns out to be nothing → someone glances at it for
+five minutes. **"99% accuracy" blends both into one number and hides that.**
+
+> "So the right question isn't how accurate are you, it's how many do you miss —
+> because misses are the only error that costs real money.
+>
+> And that's the AE setting the scorecard. If all three vendors *and their own team*
+> get judged on misses against their own files, that's a criterion built around our
+> pitch and nobody else's."
+
+#### Side A — the ask
+
+Yes, it's for after the call. **The key word is "quietly."**
+
+> "No procurement, no announcement, no commitment. Low stakes is what makes it an
+> easy yes. And what he actually leaves with is their number for question five, the
+> name of whoever owns intake, and a date to scope it."
+
+#### Side B — the opener
+
+> "It does three things in one breath. It proves he read their earnings call. It
+> concedes their strength before they have to defend it. And it makes a tiny ask —
+> ten minutes — framed as 'find out if I'm wrong,' which nobody refuses.
+>
+> And 'before I tell you anything about us' inverts the normal vendor call. It
+> signals he's not there to pitch."
+
+#### Side B — why a don't-say list exists at all
+
+> "The AE has a fact sheet full of impressive numbers, and under pressure he'll reach
+> for them. The list is a guardrail for the moment he gets nervous."
+
+Each item is there because it is:
+- **phone-support proof** — autonomous resolution, CSAT/NPS
+- **handing him a rebuttal** — "AI Operating System"
+- **wallpaper** — 99% accuracy, "purpose-built for insurance"
+- **inviting a question we can't answer** — Phoenix
+- **doing a competitor's prospecting for them** — any competitor's name
+
+#### Side B — the three landmines
+
+**They share one pattern, and it's worth saying out loud: concede fast, then
+redirect.** All three objections are *true*. Arguing with a true objection is how you
+lose the room.
+
+| Objection | The move |
+|---|---|
+| *"We already built this. Why wouldn't we extend it?"* | "You probably should, for summarizing." Then narrow it — was it built to rank by opportunity or consequence? **Don't fight the premise, change the question.** |
+| *"Who else in insurance runs this in production?"* | "In US claims, I can't name one." **Not flinching is the only thing that gets you through it.** Any hedge reads as evasion. Then convert it into the ask — which is exactly why we're proposing he measure on his own files. |
+| *"Roots is in Guidewire's app store. Are you?"* | **"Not today."** Two words, then move. A longer answer sounds defensive about something we can't change. |
+
 ---
 
 *Still to come: the wrap-up, and the rejected list.*
