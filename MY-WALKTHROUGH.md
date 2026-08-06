@@ -742,6 +742,70 @@ workflow live; it plugs into Guidewire, which they already run; SOC 2 Type 2 and
 data residency means the data never leaves the country. **None of these win
 anything** — they just stop the security review from killing it.
 
+### Three things I left out on purpose
+
+**The frame that makes this judgment rather than editing:** all three are on the fact
+sheet Notch handed me, and none of them are bad. They're all good material for a
+different conversation.
+
+> "And then three things I left out on purpose. All three are on the fact sheet Notch
+> gave me, which I think is the point — the brief says use what earns its place. So
+> it's less about what I found and more about what I could tell doesn't belong.
+>
+> And none of them are bad. They're all good material for a different conversation."
+
+**1. The call-centre numbers** — 70–73% autonomous resolution, 15–20% CSAT/NPS.
+
+> "The autonomous resolution numbers and the satisfaction lift — those come from AI
+> answering phone calls, not reading documents. But the real reason isn't that
+> they're off topic. It's that Notch's whole problem here is looking like a phone
+> company moving into claims, and bringing phone numbers to a claims buyer just
+> confirms it.
+>
+> And specifically — Hanover publishes seventy-one percent NPS in their own investor
+> deck. So offering them a fifteen to twenty percent lift on satisfaction says you
+> didn't read it."
+
+⚠️ **Say "71% NPS," not "satisfaction score."** It's written as satisfaction in my
+doc and it's the one thing in this section a claims person would catch.
+
+**2. Phoenix Insurance.**
+
+📖 **What a "reference" is:** an existing customer the buyer can phone up and ask
+*"did this actually work for you?"* At a regulated company it's often decisive.
+Before Hanover signs anything, someone asks *"who else like us runs this in
+production, and can we talk to them?"* Notch's only insurance logo is Phoenix —
+Israeli (different regulator, different laws) **and an investor**, so the endorsement
+isn't independent.
+
+> "Phoenix is Notch's only insurance logo, so every instinct says lead with it. But
+> Phoenix is also an investor, and our own CEO has said that publicly.
+>
+> So if the AE presents it as independent proof and the buyer's team looks it up —
+> which they will — a weak reference becomes a trust problem.
+>
+> And the second thing is, the moment you bring up references, the next question is
+> 'who else, in US claims?' And the answer is nobody I can name. So you've walked
+> into your own worst question. If he asks, answer honestly. Just don't volunteer
+> it."
+
+**3. "The AI Operating System for Regulated Industries."**
+
+📖 **Why, precisely.** It's not that Hanover already reduces complexity. It's that
+their CEO **publicly said** they're building reusable AI capabilities *to reduce
+complexity.* So a platform pitch hands him a ready-made objection sourced from his
+own boss.
+
+> "And the platform pitch — 'the AI Operating System for Regulated Industries.'
+> That's probably Notch's strongest argument in general. It's the wrong one here.
+>
+> Their CEO has publicly committed to building reusable AI capabilities to reduce
+> complexity. So if you walk in with 'we're an operating system,' you've handed him
+> his own rebuttal. He doesn't have to think of it — his CEO already said it for him.
+>
+> It's not that the platform story's wrong. It's just the second conversation, not
+> the first."
+
 ---
 
-*More sections to come: three things left out, Part 3 and the wrap-up.*
+*More sections to come: Part 3 and the wrap-up.*
